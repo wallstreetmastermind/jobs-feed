@@ -2,7 +2,7 @@
  "task_id": "jobs-database-update",
  "window": "2026-12-11",
  "host": "wsmm-oracle-arm-free-12gb",
- "status": "RETRY",
- "claimed_at": "2026-12-11T18:41:08.881836+00:00",
- "completed_at": "2026-12-11T19:17:00.726201+00:00"
+ "status": "RUNNING",
+ "claimed_at": "2026-12-11T19:37:03.642641+00:00",
+ "source_recovery": true
 }
