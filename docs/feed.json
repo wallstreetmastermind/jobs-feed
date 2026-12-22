@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T06:27:56Z",
+  "updatedAt": "2026-12-22T07:26:13Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -77714,6 +77714,31 @@
       "companyDetails": {
         "website": null,
         "description": "Solutions Specialist- Alternative Investments at SEI Investments. Location: USA - PA - Oaks.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-0826333a",
+      "title": "Specialist I, Alternative Investment Funds",
+      "company": "SEI Investments",
+      "location": "USA - PA - Oaks",
+      "url": "https://seic.wd1.myworkdayjobs.com/SEI_Global_Services/job/USA---PA---Oaks/Specialist-I--Alternative-Investment-Funds_R0039402",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 79,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
