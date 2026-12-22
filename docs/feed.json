@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T09:25:41Z",
+  "updatedAt": "2026-12-22T11:20:33Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -39114,34 +39114,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-ac673aa9",
-      "title": "Investment Banking Analyst - Financial Services - Depositories",
-      "company": "Piper Sandler",
-      "location": "Houston 4, TX-Main Street; Houston, TX",
-      "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Houston-4-TX-Main-Street/Investment-Banking-Analyst---Financial-Services---Depositories_R-100762",
-      "description": "<p><strong>Investment Banking Analyst - Financial Services - Depositories</strong> at Piper Sandler. Location: Houston 4, TX-Main Street.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday",
-        "Investment banking",
-        "source:public_trackers"
-      ],
-      "confidence": 1.0,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Analyst - Financial Services - Depositories at Piper Sandler. Location: Houston 4, TX-Main Street.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-513ccab0",
       "title": "Investment Banking Senior Analyst, Technology",
       "company": "Citi",
@@ -47802,6 +47774,31 @@
       "company": "Db",
       "location": "Amsterdam, Netherlands",
       "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/Investment-Banking-Associate--F-M-X-_R0451211-1",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 90,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-d643edaa",
+      "title": "Associate - Investment Banking, Industrials",
+      "company": "Guggenheimpartners",
+      "location": "Chicago, IL",
+      "url": "https://guggenheim.wd1.myworkdayjobs.com/Guggenheim_Careers/job/Chicago/Associate---Investment-Banking--Industrials_14871",
       "description": "",
       "postingDate": null,
       "deadline": null,
