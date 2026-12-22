@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T11:20:33Z",
+  "updatedAt": "2026-12-22T12:22:36Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -35124,33 +35124,6 @@
       }
     },
     {
-      "jobId": "wsmm-oraclecloud-92d601c7",
-      "title": "US Equity Research - Small and Mid Cap Industrials - Analyst",
-      "company": "J.P. Morgan",
-      "location": "Ny, US",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808904",
-      "description": "US Equity Research - Small and Mid Cap Industrials - Analyst",
-      "postingDate": "2026-12-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Analysts",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.96,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-oraclecloud-f1f0489b",
       "title": "Investment Banking [Multiple Positions Available]",
       "company": "J.P. Morgan",
@@ -48763,33 +48736,6 @@
       "companyDetails": {
         "website": null,
         "description": "Senior Associate at Advantage Capital Partners. Location: New Orleans, LA.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-8d8870da",
-      "title": "Asset Management - Equity Research Analyst, Industrials  - Associate",
-      "company": "J.P. Morgan",
-      "location": "New York, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805331",
-      "description": "As a Research Associate in the Equity Research Department at JP Morgan Asset Management you will support a Senior Research Analyst in their efforts to analyze companies and generate positive investment performance",
-      "postingDate": "2026-11-10T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Portfolio Management",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.99,
-      "score": 89,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
@@ -86439,6 +86385,31 @@
       "companyDetails": {
         "website": null,
         "description": "Sr. Consultant, Alternative Investments and Privates, IPS at Northern Trust. Location: Chicago, IL.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-2bc7f06e",
+      "title": "Associate, Investments (Energy)",
+      "company": "Brookfield",
+      "location": "New York, NY",
+      "url": "https://brookfield.wd5.myworkdayjobs.com/brookfield/job/New-York-New-York/Associate--Investments--Energy-_R2051526",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Other Finance",
+      "jobTags": [
+        "Other",
+        "source:workday"
+      ],
+      "confidence": 0.75,
+      "score": 68,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
