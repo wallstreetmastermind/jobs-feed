@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T22:22:53Z",
+  "updatedAt": "2026-12-22T23:21:01Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -21360,6 +21360,32 @@
         "PE",
         "Full-Time",
         "source:linkedin_jobs"
+      ],
+      "confidence": 0.99,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-f9a8d8c8",
+      "title": "Asset Management - Private Equity Secondaries - Program Analyst",
+      "company": "JPMorgan Chase",
+      "location": "New York, NY",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819339",
+      "description": "As an Analyst in the Private Equity Secondary Group, you will engage broadly in various areas of private equity, but primarily focus on secondaries and contribute to all aspects of the secondary deal proces",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Analysts",
+        "source:oraclecloud"
       ],
       "confidence": 0.99,
       "score": 96,
@@ -66308,6 +66334,31 @@
       ],
       "confidence": 0.98,
       "score": 84,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-70c7f3be",
+      "title": "Middle Market & RIA Fixed Income Salesperson",
+      "company": "Piper Sandler",
+      "location": "4 Locations",
+      "url": "https://pipersandler.wd501.myworkdayjobs.com/Piper_Sandler_Careers/job/Memphis-TN/Middle-Market---RIA-Fixed-Income-Salesperson_R-100838",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 83,
       "companyDetails": {
         "website": null,
         "description": null,
