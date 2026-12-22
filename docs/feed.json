@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T05:23:46Z",
+  "updatedAt": "2026-12-22T06:27:56Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -56828,6 +56828,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-7b319754",
+      "title": "Equity Research Analyst, Food Products & Producers",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/equity-research-analyst-food-products-and-producers/287/104913788912",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-phenom-32bfaee0",
       "title": "State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship",
       "company": "State Street",
@@ -63777,6 +63802,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-c781a022",
+      "title": "Equity Research Associate - Machinery sector",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/equity-research-associate-machinery-sector/287/104892123632",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 85,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-7015bfa6",
       "title": "ETF Capital Markets Quantitative Lead, Americas",
       "company": "Invesco Private Capital",
@@ -67117,6 +67167,31 @@
         "source:public_trackers"
       ],
       "confidence": 0.98,
+      "score": 84,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-4a96f5e6",
+      "title": "Equity Research Senior Associate, Biotechnology & Pharma",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/equity-research-senior-associate-biotechnology-and-pharma/287/104904724944",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.97,
       "score": 84,
       "companyDetails": {
         "website": null,
