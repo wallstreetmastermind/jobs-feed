@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T01:24:44Z",
+  "updatedAt": "2026-12-22T02:27:04Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -60686,6 +60686,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-e1d64975",
+      "title": "Associate, Credit, US Direct Lending",
+      "company": "Aresmgmt",
+      "location": "Los Angeles, CA",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/Los-Angeles-CA---Century-City/Associate--Credit--US-Direct-Lending_R7994",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Credit",
+      "jobTags": [
+        "PC",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-99c94022",
       "title": "Analyst, Hotels",
       "company": "JLL",
@@ -74219,6 +74244,31 @@
         "source:public_trackers"
       ],
       "confidence": 1.0,
+      "score": 81,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-c88fea5c",
+      "title": "Senior Associate, Real Estate Asset Management (Logistics)",
+      "company": "Aresmgmt",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/Amsterdam-Netherlands/Senior-Associate--Real-Estate-Asset-Management--Logistics-_R8695-1",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.99,
       "score": 81,
       "companyDetails": {
         "website": null,
