@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T00:18:37Z",
+  "updatedAt": "2026-12-22T01:24:44Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -13542,6 +13542,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-c10e0427",
+      "title": "Investment Banking Analyst - Technology, Media & Telecom (TMT)",
+      "company": "Truist",
+      "location": "New York, NY",
+      "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Investment-Banking-Analyst---Technology--Media---Telecom--TMT-_R0123113",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-efinancialcareers-fca20cc9",
       "title": "Public Finance - Investment Banking - Analyst",
       "company": "JPMorgan Chase & Co.",
@@ -20258,6 +20283,32 @@
       ],
       "confidence": 1.0,
       "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-71d2aa79",
+      "title": "Fixed Income Syndicate Analyst - Assistant",
+      "company": "JPMorgan Chase",
+      "location": "Central and Western, Hong Kong Island, Hong Kong",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817762",
+      "description": "Support new bond offerings and marketing through roadshow meeting coordination, deal coordination, book reconciliation, risk management and transaction documentation.",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Trading Global Population",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.95,
+      "score": 97,
       "companyDetails": {
         "website": null,
         "description": null,
