@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T03:21:21Z",
+  "updatedAt": "2026-12-22T04:25:00Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -2669,6 +2669,34 @@
       "companyDetails": {
         "website": null,
         "description": "MUFG just opened its 2028 Global Corporate & Investment Banking Summer Analyst applications across three U.S. offices.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-fffae8d8",
+      "title": "Q3 2027 Off-Cycle Internship - Corporate Finance (IT Services)",
+      "company": "Houlihan Lokey",
+      "location": "Frankfurt, Germany",
+      "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/Q3-2027-Off-Cycle-Internship---Corporate-Finance--IT-Services-_R3841",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Off-Cycle Internship",
+        "Cycle:2027",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 1.0,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -13697,6 +13725,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-80cc5d4f",
+      "title": "Investment Banking Industrials Analyst - New York",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://morganstanley.eightfold.ai/careers/job/549800876518",
+      "description": "",
+      "postingDate": "2026-12-21T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Banking",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-linkedin_jobs-bb8f8436",
       "title": "Analyst, Investment Banking, Energy",
       "company": "Scotiabank - Global Banking and Markets",
@@ -20308,6 +20362,60 @@
         "source:oraclecloud"
       ],
       "confidence": 0.95,
+      "score": 97,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-f4c9d800",
+      "title": "2027 Financial Analyst (Class of 2027), Portfolio Valuation and Fund Advisory Services - Los Angeles",
+      "company": "Houlihan Lokey",
+      "location": "Los Angeles, CA",
+      "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/XMLNAME-2027-Financial-Analyst--Class-of-2027---Portfolio-Valuation-and-Fund-Advisory-Services---Los-Angeles_R3715",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "Other",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.97,
+      "score": 97,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-1f731810",
+      "title": "Summer 2027 Financial Analyst (Class of 2028), Transaction Advisory Services – Financial Due Diligence - New York",
+      "company": "Houlihan Lokey",
+      "location": "New York, NY",
+      "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/New-York-NY-USA/Summer-2027-Financial-Analyst--Class-of-2028---Transaction-Advisory-Services---Financial-Due-Diligence---Multiple-Locations_R2918",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "Other",
+        "Summer Internship",
+        "Cycle:2027",
+        "Start:Summer 2027",
+        "source:workday"
+      ],
+      "confidence": 0.96,
       "score": 97,
       "companyDetails": {
         "website": null,
@@ -40317,6 +40425,34 @@
       }
     },
     {
+      "jobId": "wsmm-workday-02c18eea",
+      "title": "2027 Graduate Financial Analyst - Corporate Finance (Industrials)",
+      "company": "Houlihan Lokey",
+      "location": "Frankfurt, Germany; Zurich, Switzerland",
+      "url": "https://hl.wd1.myworkdayjobs.com/Campus/job/Frankfurt-Germany/XMLNAME-2027-Graduate-Financial-Analyst---Corporate-Finance--Industrials-_R3716",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday",
+        "3 openings"
+      ],
+      "confidence": 1.0,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-phenom-2a2550d1",
       "title": "Research Associate, U.S. Oil & Gas E&P",
       "company": "RBC Capital Markets",
@@ -53633,6 +53769,31 @@
       "companyDetails": {
         "website": null,
         "description": "Full details are on the firm's posting — apply via the link above.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-96ff5a5d",
+      "title": "Financial Modeling Analyst – Affordable Housing Investments (St. Petersburg, FL)",
+      "company": "Raymondjames",
+      "location": "United States",
+      "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondjamesCareers/job/Saint-Petersburg-Florida---United-States/Acquisition-Analyst-I_R-0014204",
+      "description": "",
+      "postingDate": "2026-12-19T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.91,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -74538,6 +74699,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-d0eab447",
+      "title": "Investment Portfolio Associate (Los Angeles, CA)",
+      "company": "Raymondjames",
+      "location": "United States",
+      "url": "https://raymondjames.wd1.myworkdayjobs.com/RaymondjamesCareers/job/Los-Angeles-California---United-States/Investment-Portfolio-Associate--Los-Angeles--CA-_R-0014126",
+      "description": "",
+      "postingDate": "2026-12-11T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "source:workday"
+      ],
+      "confidence": 0.72,
+      "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-ukg-88bf4fc9",
       "title": "ASSET MANAGER, MULTIFAMILY",
       "company": "Kennedy Wilson",
@@ -81485,6 +81671,31 @@
         "source:public_trackers"
       ],
       "confidence": 0.95,
+      "score": 77,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-8b3922d5",
+      "title": "Quantitative Finance Analyst",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Quantitative-Finance-Analyst_26039426-2",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "source:workday"
+      ],
+      "confidence": 0.72,
       "score": 77,
       "companyDetails": {
         "website": null,
