@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T02:27:04Z",
+  "updatedAt": "2026-12-22T03:21:21Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -74257,6 +74257,31 @@
       "company": "Aresmgmt",
       "location": "Amsterdam, Netherlands",
       "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/Amsterdam-Netherlands/Senior-Associate--Real-Estate-Asset-Management--Logistics-_R8695-1",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 81,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-343288d0",
+      "title": "PGIM Real Estate, Investment Associate (Atlanta, Georgia)",
+      "company": "Prudential",
+      "location": "Atlanta, GA",
+      "url": "https://pru.wd5.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/PGIM-Real-Estate--Investment-Associate--Atlanta--Georgia-_R-124934-2",
       "description": "",
       "postingDate": null,
       "deadline": null,
