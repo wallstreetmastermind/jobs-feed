@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T07:26:13Z",
+  "updatedAt": "2026-12-22T09:25:41Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -6037,6 +6037,32 @@
       "companyDetails": {
         "website": null,
         "description": "HSBC has opened 2 new 2028 Investment Banking internship applications!",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-984eb6cd",
+      "title": "O&A Benelux Coverage Seasonal Intern (f/m/x)",
+      "company": "Db",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/O-A-Benelux-Coverage-Seasonal-Intern--f-m-x-_R0453348",
+      "description": "",
+      "postingDate": "2026-12-02T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Internship",
+        "source:workday"
+      ],
+      "confidence": 0.98,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -14658,33 +14684,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-5f3a1b3e",
-      "title": "Analyst, Industrials - Investment Banking",
-      "company": "BMO Capital Markets",
-      "location": "Chicago, IL; New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Industrials---Investment-Banking_R260020148",
-      "description": "We are looking for an Investment Banking Analyst to join our team at BMO Capital Markets. This role involves providing analytical support, developing financial models, and collaborating with stakeholders to deliver exceptional client experiences. If you have a strong background in finance and investment banking, we want to hear from you!",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 98,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-91458b51",
       "title": "2028 Summer Financial Analyst – Secondaries & Directs Advisory Groups (Class of 2029) - West Palm Beach",
       "company": "Houlihan Lokey",
@@ -17347,6 +17346,33 @@
         "source:linkedin_jobs"
       ],
       "confidence": 1.0,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-16282487",
+      "title": "2027 Graduate Programme - DCM & Syndicate Analyst (f/m/x)",
+      "company": "Db",
+      "location": "Zürich Uraniastrasse 9",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/XMLNAME-2027-Graduate-Programme---DCM---Syndicate-Analyst--f-m-x-_R0453097",
+      "description": "",
+      "postingDate": "2026-12-03T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.99,
       "score": 98,
       "companyDetails": {
         "website": null,
@@ -22427,6 +22453,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-21bcfd54",
+      "title": "Investment Banking and Capital Markets-Banker- Biopharma Healthcare Associate",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Investment-Banking-and-Capital-Markets-Banker-Healthcare-Associate_R0441015",
+      "description": "",
+      "postingDate": "2026-12-18T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-lever-e33749ab",
       "title": "Tech M&A Investment Banking Full-Time Associate, Boston",
       "company": "Aeris Partners",
@@ -22632,6 +22683,31 @@
         "source:linkedin_jobs"
       ],
       "confidence": 1.0,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ab55a9e1",
+      "title": "Investment Banking and Capital Markets–Banker–Fintech Associate",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Investment-Banking-and-Capital-Markets-Banker-Fintech-Associate_R0461225",
+      "description": "",
+      "postingDate": "2026-12-14T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.99,
       "score": 96,
       "companyDetails": {
         "website": null,
@@ -23062,6 +23138,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-6550b382",
+      "title": "CEEMEA (Emerging Markets) Investment Banking Associate",
+      "company": "Db",
+      "location": "London, United Kingdom",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/London-21-Moorfields/CEEMEA--Emerging-Markets--Investment-Banking-Associate_R0460587",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-oleeo-1be91d0b",
       "title": "Associate - Communications & Digital Infrastructure Advisory (London)",
       "company": "Evercore",
@@ -23130,32 +23231,6 @@
         "IB",
         "Full-Time",
         "source:linkedin_jobs"
-      ],
-      "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-f126e8cb",
-      "title": "Associate, FIG Investment Banking - New York",
-      "company": "BMO Capital Markets",
-      "location": "New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Associate--FIG-Investment-Banking---New-York_R260000550-1",
-      "description": "We are expanding our team: As an Associate in FIG Investment Banking at BMO Capital Markets in New York, you will support client portfolio management and financial analysis, collaborating with deal teams to deliver innovative solutions. Ideal candidates bring significant investment banking experience and strong analytical skills.",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday"
       ],
       "confidence": 1.0,
       "score": 96,
@@ -28416,6 +28491,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-c8033c99",
+      "title": "Investment Associate, Infrastructure Private Equity (m/f/d)",
+      "company": "Db",
+      "location": "Frankfurt, Germany",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Frankfurt-Weserst-54Mainz-Landst-11-17/Investment-Manager--Infrastructure-Investments--m-f-d-_R0438616-2",
+      "description": "",
+      "postingDate": "2026-12-14T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 94,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-efinancialcareers-a505e4b9",
       "title": "Associate - Private Equity",
       "company": "Michael Page",
@@ -29190,32 +29290,6 @@
       "companyDetails": {
         "website": null,
         "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-d84cf1c9",
-      "title": "Analyst/ Associate, Investment Banking - Montreal",
-      "company": "BMO Capital Markets",
-      "location": "MONTREAL, QC H2Y 1L6, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Analyst--Associate--Investment-Banking---Montreal_R260010184",
-      "description": "We are seeking an experienced Analyst or Associate to join our Montreal Investment Banking team, providing sector expertise and innovative solutions to clients. You will collaborate on deal teams, generate client-focused financial solutions, and manage a diverse portfolio. Ideal candidates have investment banking experience and strong analytical skills.",
-      "postingDate": "2026-11-19T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
@@ -32338,6 +32412,33 @@
         "source:searchfunder"
       ],
       "confidence": 1.0,
+      "score": 94,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-7883b0c4",
+      "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+      "company": "Db",
+      "location": "Milan, Italy",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Internship",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.98,
       "score": 94,
       "companyDetails": {
         "website": null,
@@ -40503,6 +40604,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-ee83ca0f",
+      "title": "Internship Private Equity, Club Deal Team (f/m/x)",
+      "company": "Db",
+      "location": "Milan, Italy",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Internship",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-phenom-2a2550d1",
       "title": "Research Associate, U.S. Oil & Gas E&P",
       "company": "RBC Capital Markets",
@@ -41270,6 +41397,34 @@
         "source:ukg"
       ],
       "confidence": 0.95,
+      "score": 91,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-a33c6533",
+      "title": "O&A Benelux Coverage Graduate 2027 (f/m/x)",
+      "company": "Db",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/O-A-Benelux-Coverage-Graduate-2027--f-m-x-_R0453352",
+      "description": "",
+      "postingDate": "2026-12-08T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.96,
       "score": 91,
       "companyDetails": {
         "website": null,
@@ -47642,6 +47797,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-b52fb5f2",
+      "title": "Investment Banking Associate (F/M/X)",
+      "company": "Db",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/Investment-Banking-Associate--F-M-X-_R0451211-1",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 90,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-linkedin_jobs-86268869",
       "title": "Investments Analyst - Real Estate | LA/OC",
       "company": "Tranham Partners",
@@ -50851,6 +51031,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-851afd10",
+      "title": "Internship – Fixed Income Sales and Trading (f/m/x)",
+      "company": "Db",
+      "location": "Zürich Uraniastrasse 9",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/Internship---Fixed-Income-Sales-and-Trading--f-m-x-_R0457690",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Internship",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 89,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-81e94261",
       "title": "Quantitative Trading Analyst",
       "company": "Wellington Management",
@@ -53823,6 +54029,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-bd69c7e2",
+      "title": "Investment Bank – Local Intern China",
+      "company": "Db",
+      "location": "2 Locations",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Shanghai-Two-IFC/Investment-Bank---Local-Intern-China_R0391022",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Internship",
+        "source:workday"
+      ],
+      "confidence": 0.94,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-8899e939",
       "title": "Intern",
       "company": "Neuberger Berman",
@@ -55181,6 +55413,31 @@
       "companyDetails": {
         "website": null,
         "description": "Quantitative Risk Analyst - Fixed Income, Associate at BlackRock. Location: New York, NY.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-5143430a",
+      "title": "Energy Trading – US Gas Trader",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Energy-Trading---US-Gas-Trader_R0449416",
+      "description": "",
+      "postingDate": "2026-11-24T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -56853,6 +57110,56 @@
       }
     },
     {
+      "jobId": "wsmm-workday-b8d11417",
+      "title": "US Aerospace & Defense - Analyst",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/US-Research-Associate--REITs---Associate_R0374644",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-e2c9e91e",
+      "title": "Analyst , Data Center Capital Markets, Asia Pacific",
+      "company": "JLL",
+      "location": "Singapore, Singapore",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Analyst---Data-Center-Capital-Markets--Asia-Pacific_REQ556128",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-phenom-32bfaee0",
       "title": "State Street Investment Management - Index Strategy Analyst - 2027 Summer Internship",
       "company": "State Street",
@@ -57711,6 +58018,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-54efc843",
+      "title": "Senior Portfolio Analyst – Listed Infrastructure",
+      "company": "Db",
+      "location": "Chicago, IL",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Chicago-222-South-Riverside-Plaza/Senior-Portfolio-Analyst---Listed-Infrastructure_R0460959-2",
+      "description": "",
+      "postingDate": "2026-12-09T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "source:workday"
+      ],
+      "confidence": 0.87,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-ef4eae7d",
       "title": "Treasury Associate, Liquidity & Public Credit - PFS",
       "company": "BlackRock",
@@ -57812,6 +58144,31 @@
       "companyDetails": {
         "website": null,
         "description": "Real Estate Syndications Analyst at Bank of America. Location: Charlotte, NC.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-4d666935",
+      "title": "Equity Research Specialist (f/m/x)",
+      "company": "Db",
+      "location": "Frankfurt, Germany",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Frankfurt-Taunusanlage-12/Equity-Research-Specialist--f-m-x-_R0459203",
+      "description": "",
+      "postingDate": "2026-12-07T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.94,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -63807,6 +64164,31 @@
       "company": "Citi",
       "location": "New York, NY",
       "url": "https://jobs.citi.com/job/new-york/equity-research-associate-machinery-sector/287/104892123632",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 85,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-1eb1f5a0",
+      "title": "Research Associate, Semiconductors & Semiconductor Capital Equipment",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Research-Associate--Semiconductors---Semiconductor-Capital-Equipment_R0456403",
       "description": "",
       "postingDate": null,
       "deadline": null,
@@ -80585,6 +80967,56 @@
       }
     },
     {
+      "jobId": "wsmm-workday-10ff56cd",
+      "title": "Structured Products and Derivatives Specialist, Associate",
+      "company": "Db",
+      "location": "Hong Kong, Hong Kong",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Hong-Kong-Intl-Commerce-Ctr/Structured-Products-and-Derivatives-Specialist--Associate_R0455518",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.72,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-837a1957",
+      "title": "US Rates Insurance Sales",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/US-Rates-Insurance-Sales_R0451085",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-8521251c",
       "title": "Senior Asset Manager - Truist Community Capital",
       "company": "Truist",
@@ -83148,6 +83580,33 @@
       }
     },
     {
+      "jobId": "wsmm-workday-34ac0869",
+      "title": "Private Banking Graduate Programme 2027 - Investment Manager Track (f/m/x)",
+      "company": "Db",
+      "location": "Brussels, Belgium",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brussels-Avenue-Marnix-13-15/Private-Banking-Graduate-Programme-2027---Investment-Manager-Track--f-m-x-_R0459482",
+      "description": "",
+      "postingDate": "2026-12-03T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Wealth Management",
+      "jobTags": [
+        "PWM",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 75,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-adventis-4c10ae9c",
       "title": "2027 Summer Analyst, Class of 2028, Wavebreak",
       "company": "General Atlantic",
@@ -83390,6 +83849,31 @@
       "companyDetails": {
         "website": null,
         "description": "Associate, Infrastructure AI at Brookfield. Location: Toronto, Canada.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-2e27a531",
+      "title": "US High Yield Consumer Analyst",
+      "company": "Db",
+      "location": "New York, NY",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/US-High-Yield-Consumer-Analyst_R0447164",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Other Finance",
+      "jobTags": [
+        "Other",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 75,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -84166,6 +84650,31 @@
         "source:searchfunder"
       ],
       "confidence": 1.0,
+      "score": 74,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-59391622",
+      "title": "Portfolio Engineer, AVP",
+      "company": "Db",
+      "location": "London, United Kingdom",
+      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/London-45-Cannon-Street/Portfolio-Engineer--AVP_R0458832-1",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "source:workday"
+      ],
+      "confidence": 0.86,
       "score": 74,
       "companyDetails": {
         "website": null,
