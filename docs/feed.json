@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T21:28:24Z",
+  "updatedAt": "2026-12-22T22:22:53Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -253,6 +253,34 @@
       "companyDetails": {
         "website": null,
         "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-5a4c3725",
+      "title": "2027 KBCM Investment Banking Summer Analyst - Charlotte, NC",
+      "company": "KeyBanc Capital Markets",
+      "location": "Charlotte, NC",
+      "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Charlotte-NC/XMLNAME-2027-KBCM-Investment-Banking-Summer-Analyst---Charlotte--NC_R-37713",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Summer Internship",
+        "Cycle:2027",
+        "Start:Summer 2027",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -56046,6 +56074,31 @@
       "companyDetails": {
         "website": null,
         "description": "Analyst , Data Center Capital Markets, Asia Pacific at JLL. Location: Singapore, Singapore.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-2b2692e9",
+      "title": "Trader, Stock Loan",
+      "company": "HilltopSecurities",
+      "location": "Matawan, Nj, US",
+      "url": "https://ejlu.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/HilltopHoldingsAllJobs/job/32335",
+      "description": "HilltopSecurities is looking to hire a Stock Loan Trader. The qualified candidate will be responsible for daily interaction with clients and the sales force to facilitate borrow and loan transactions with a nationwide network of registered broker-dealers. The Trader manages risk of positions owned and interacts with senior management about market conditions and risk being taken.",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.98,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
