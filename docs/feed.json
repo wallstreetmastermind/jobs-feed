@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T04:25:00Z",
+  "updatedAt": "2026-12-22T05:23:46Z",
   "jobs": [
     {
       "jobId": "wsmm-linkedin_jobs-9ed0a199",
@@ -40453,6 +40453,56 @@
       }
     },
     {
+      "jobId": "wsmm-workday-e09b5a57",
+      "title": "Financial Analyst - Corporate Finance (Industrials)",
+      "company": "Houlihan Lokey",
+      "location": "Frankfurt, Germany",
+      "url": "https://hl.wd1.myworkdayjobs.com/Lateral/job/Frankfurt-Germany/Financial-Analyst---Corporate-Finance--Industrials-_R2584",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-22e6a7ba",
+      "title": "Senior Financial Analyst - Corporate Finance (Consumer Group)",
+      "company": "Houlihan Lokey",
+      "location": "Zurich, Switzerland",
+      "url": "https://hl.wd1.myworkdayjobs.com/Lateral/job/Zurich-Switzerland/Senior-Financial-Analyst---Corporate-Finance--Consumer-Group-_R3709",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-phenom-2a2550d1",
       "title": "Research Associate, U.S. Oil & Gas E&P",
       "company": "RBC Capital Markets",
@@ -47558,6 +47608,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.9,
+      "score": 90,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-c6b89dc6",
+      "title": "Associate - Corporate Finance (Industrials)",
+      "company": "Houlihan Lokey",
+      "location": "Frankfurt, Germany; London, United Kingdom",
+      "url": "https://hl.wd1.myworkdayjobs.com/Lateral/job/Frankfurt-Germany/Associate---Corporate-Finance--Industrials-_R3086",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday",
+        "3 openings"
+      ],
+      "confidence": 1.0,
       "score": 90,
       "companyDetails": {
         "website": null,
