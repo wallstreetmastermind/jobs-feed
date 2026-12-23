@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T18:26:30Z",
+  "updatedAt": "2026-12-23T21:26:07Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -55466,32 +55466,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-1127b672",
-      "title": "Equity Research Associate – U.S. Chemicals",
-      "company": "BMO Capital Markets",
-      "location": "New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Equity-Research-Associate---US-Chemicals_R260025210",
-      "description": "Application Deadline:12/30/2026Address:151 W 42nd StreetJob Family Group:Customer SolutionsBMO Capital Markets is a leading, full-service financial services provider. We offer corporate and investment",
-      "postingDate": "2026-10-30T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Customer Solutions",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-public_trackers-a7559a38",
       "title": "Quant Research – Systematic Trading, Intern",
       "company": "Jain Global",
@@ -57591,33 +57565,6 @@
       "companyDetails": {
         "website": null,
         "description": "Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions and automation. We specialise in providing liquidity as an options market maker – meaning we are committed to providing competitive quotes that we are willing to both buy and sell. To do this successfully we design and implement our own low latency technologies, trading ",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-greenhouse-58825229",
-      "title": "Junior Quantitative Researcher",
-      "company": "Akuna Capital",
-      "location": "Chicago, IL",
-      "url": "https://www.akunacapital.com/careers/job/8036541/?gh_jid=8036541",
-      "description": "<p><span><strong>About Akuna:</strong></span></p>\n<p><span><span>Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liquidity as an options market-maker – meaning we are committed to providing competitive quotes that we are willing to both buy and sell. To do this successfully, we design and implement our own low latency technologies, trading strategies and mathematical models.</span></span></p>\n<p><span><span>Our Founding Partners</span><span>first conceptualized Akuna in their hometown of Sydney. They opened the firm’s first office in 2011 in the heart of the derivatives industry and the options capital of the world – Chicago. Today, Akuna is proud to operate from additional offices in Sydney, Shanghai, London, and Singapore. </span></span></p>\n<p><strong>What you’ll do as a Junior Quantitative Researcher at Akuna:</strong></p>\n<p>Akuna’s Quant team is looking to add Junior Quant Researchers to a team of mathematicians, statisticians, and technologists. This team creates trading strategies scientifically by combining its quantitative expertise with sophisticated understanding of derivatives and financial markets.</p>\n<p>We are looking for talented researchers who can apply and develop machine learning algorithms to contribute to Akuna’s strategy portfolio. In this role you will:</p>\n<ul>\n<li>Develop trading strategies using statistical and machine learning algorithms.</li>\n<li>Design and implement optimization algorithms for portfolio construction.</li>\n<li>Develop quantitative models describing market behavior.</li>\n<li>Advance existing initiatives and explore opportunities for new research topics.</li>\n</ul>\n<p><strong>Qualities that make great candidates:</strong></p>\n<ul>\n<li>Bachelors, masters, or PhD in a technical field – Engineering, Statistics, Computer Science, Mathematics, Physics (or a related subject) must be completed upon employment</li>\n<li>Expertise in statistics and machine learning</li>\n<li>Experience building mathematical models for complex real-world problems</li>\n<li>Intermediate programming skills in Python</li>\n<li>The ability to react quickly and accurately to rapidly changing market conditions, including the ability to quickly and accurately respond and/or solve math and coding problems are essential functions of the role</li>\n<li>Financial experience is not a requirement</li>\n<li>Must be graduating August 2027 or prior</li>\n<li>GPA of 3.5 or above</li>\n<li>Legal authorization to work in the U.S. is required on the first day of employment including F-1 students using OPT or STEM</li>\n</ul>\n<p>**Resumes must be submitted in PDF format. </p>\n<p><strong>In addition to technical skillsets, Akuna values the unique perspectives people can bring to the table to collaboratively solve complex problems and drive Akuna forward. We want everyone to feel empowered to apply. We welcome your application and encourage you to take the first steps toward your future with us!</strong></p>\n<p><strong>Please note:</strong> By submitting an application for this role, you are indicating this is your top preference and acknowledge you will not be considered for other Quant and/or Tech roles at Akuna this recruiting season. This acknowledgement does not limit applications to Trading roles - in addition to this role, you may apply to any Trader roles of interest. </p>\n<p><em>In accordance with Illinois Equal Pay Act, the minimum base salary starts at $150,000. <em>Exact compensation offered may vary based on many factors including, but not limited to, the candidate’s experience, qualifications, and skill set. This role is also eligible for a discretionary performance bonus as part of the total compensation package and includes a comprehensive benefits package that may encompass employer-paid medical, dental, vision, retirement contributions, paid time off, and other benefits. The minimum base salary herein was determined in good faith by Akuna Capital LLC.</em></em></p>",
-      "postingDate": "2026-12-11T00:00:00Z",
-      "deadline": null,
-      "salary": "$150,000",
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Quant",
-        "Full-Time",
-        "source:greenhouse"
-      ],
-      "confidence": 0.95,
-      "score": 86,
-      "companyDetails": {
-        "website": null,
-        "description": "Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liquidity as an options market-maker – meaning we are committed to providing competitive quotes that we are willing to both buy and sell. To do this successfully, we design and implement our own low latency technologies, tradin",
         "logo": null
       }
     },
