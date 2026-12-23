@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T21:26:07Z",
+  "updatedAt": "2026-12-23T22:22:48Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -22579,32 +22579,6 @@
       "companyDetails": {
         "website": null,
         "description": "Investment Banking Associate | Consumer at Houlihan Lokey. Location: Chicago, IL.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-e3fbc912",
-      "title": "Analyst, Healthcare Capital Group",
-      "company": "KeyBanc Capital Markets",
-      "location": "Seattle, WA",
-      "url": "https://keybank.wd5.myworkdayjobs.com/External_Career_Site/job/Seattle-WA/Analyst--ICG_R-42082",
-      "description": "<p><strong>Analyst, Healthcare Capital Group</strong> at KeyBanc Capital Markets. Location: Seattle, WA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.9,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst, Healthcare Capital Group at KeyBanc Capital Markets. Location: Seattle, WA.",
         "logo": null
       }
     },
