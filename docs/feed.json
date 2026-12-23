@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T05:21:51Z",
+  "updatedAt": "2026-12-23T06:26:52Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -59412,32 +59412,6 @@
       "companyDetails": {
         "website": null,
         "description": "AUD Syndicate, Debt Capital Markets at Citi. Location: Sydney, New South Wales, Australia.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-d6cfdfe3",
-      "title": "Research Analyst - Retails (Softlines)",
-      "company": "Citi",
-      "location": "New York, NY",
-      "url": "https://jobs.citi.com/job/new-york/research-analyst-retails-softlines/287/104691449728",
-      "description": "<p><strong>Research Analyst - Retails (Softlines)</strong> at Citi. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.98,
-      "score": 86,
-      "companyDetails": {
-        "website": null,
-        "description": "Research Analyst - Retails (Softlines) at Citi. Location: New York, NY.",
         "logo": null
       }
     },
