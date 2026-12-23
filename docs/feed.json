@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T01:27:47Z",
+  "updatedAt": "2026-12-23T03:24:03Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -83175,6 +83175,31 @@
         "source:searchfunder"
       ],
       "confidence": 1.0,
+      "score": 74,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-78a77375",
+      "title": "Senior Associate, Valuation",
+      "company": "Hilco Streambank LLC",
+      "location": "Northbrook, IL",
+      "url": "https://hilcoglobal.wd1.myworkdayjobs.com/Hilco_Global_Careers/job/Northbrook-IL/Senior-Associate--Valuation_R-100791",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Valuation",
+      "jobTags": [
+        "Other",
+        "source:workday"
+      ],
+      "confidence": 0.85,
       "score": 74,
       "companyDetails": {
         "website": null,
