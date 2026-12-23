@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T08:25:15Z",
+  "updatedAt": "2026-12-23T09:27:21Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -19889,6 +19889,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-e715e547",
+      "title": "IB - Corporate Finance MENA Coverage - Analyst",
+      "company": "Deutsche Bank",
+      "location": "Dubai, UAE",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74310",
+      "description": "",
+      "postingDate": "2026-12-23T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 97,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-oraclecloud-80ed13df",
       "title": "Fixed Income Syndicate Analyst - Assistant",
       "company": "J.P. Morgan",
@@ -29599,33 +29625,6 @@
       "companyDetails": {
         "website": null,
         "description": "Tudor Investment Corporation, often referred to as Tudor Group, is a US-based hedge fund founded by Paul Tudor Jones. The firm is known for its macro trading strategies, investing across currencies, commodities, interest rates, and equities based on global economic and geopolitical trends. Headquartered in Greenwich, Connecticut, Tudor manages capital for institutional investors and high-net-worth",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-2e52126f",
-      "title": "Investment Banking – Central & Eastern Europe Coverage – Analyst – London",
-      "company": "J.P. Morgan",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775931",
-      "description": "<p><strong>Investment Banking – Central & Eastern Europe Coverage – Analyst – London</strong> at J.P. Morgan. Location: LONDON, LONDON, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-23T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Analysts",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.99,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking – Central & Eastern Europe Coverage – Analyst – London at J.P. Morgan. Location: LONDON, LONDON, United Kingdom.",
         "logo": null
       }
     },
@@ -68643,6 +68642,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-263a51dd",
+      "title": "Analyst - Capital Markets, Singapore",
+      "company": "JLL",
+      "location": "Singapore, Singapore",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Singapore/Analyst---Capital-Markets--Singapore_REQ536499",
+      "description": "",
+      "postingDate": "2026-12-23T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.7,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-c73cfe84",
       "title": "Discover DRW Trading - Singapore",
       "company": "DRW",
@@ -68742,6 +68766,31 @@
         "source:efinancialcareers"
       ],
       "confidence": 0.95,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-06949d53",
+      "title": "Analyst, Capital Markets - Multifamily Investment Sales",
+      "company": "JLL",
+      "location": "2 Locations",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/SAN-ANTONIO-TX/Analyst--Capital-Markets---Multifamily-Investment-Sales_REQ556644-1",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.7,
       "score": 82,
       "companyDetails": {
         "website": null,
