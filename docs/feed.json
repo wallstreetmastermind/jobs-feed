@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T00:25:45Z",
+  "updatedAt": "2026-12-23T01:27:47Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -52547,32 +52547,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-61bab474",
-      "title": "Associate I,  Asset Securitization Group",
-      "company": "Truist",
-      "location": "New York, NY",
-      "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/New-York-NY/Associate-I---Asset-Securitization-Group_R0118569",
-      "description": "<p><strong>Associate I,  Asset Securitization Group</strong> at Truist. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.93,
-      "score": 88,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate I,  Asset Securitization Group at Truist. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-ad5da838",
       "title": "Private Equity & Alternative Investments Senior Analyst",
       "company": "Truist",
@@ -76877,33 +76851,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-3c5e8e64",
-      "title": "Underwriter IV- LIHTC/Tax Credit",
-      "company": "PNC",
-      "location": "Portland, OR; Phoenix, AZ; Boise, ID; Calabasas, CA; Los Angeles, CA; San Diego, CA; Denver, CO; Dallas, TX; Seattle, WA",
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/OR---Portland/Underwriter-IV--Tax-Credit_R219330",
-      "description": "We are seeking an experienced Underwriter IV to independently manage complex credit transactions and provide expert recommendations for asset structuring. This role requires advanced financial analysis and risk assessment skills, with the ability to coach and lead underwriters. Ideal candidates will have significant industry experience and expertise in credit analysis.",
-      "postingDate": "2026-12-09T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Credit Policy",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.83,
-      "score": 79,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-7e2658f1",
       "title": "Solutions Specialist- Alternative Investments",
       "company": "SEI Investments",
@@ -79739,32 +79686,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-8521251c",
-      "title": "Senior Asset Manager - Truist Community Capital",
-      "company": "Truist",
-      "location": "3 Locations",
-      "url": "https://truist.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA/Senior-Asset-Manager---Truist-Community-Capital_R0123080",
-      "description": "<p><strong>Senior Asset Manager - Truist Community Capital</strong> at Truist. Location: 3 Locations.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-21T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.75,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Senior Asset Manager - Truist Community Capital at Truist. Location: 3 Locations.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-be3c1070",
       "title": "KPB Senior/Junior Portfolio Analyst",
       "company": "KeyBanc Capital Markets",
@@ -79814,34 +79735,6 @@
       "companyDetails": {
         "website": null,
         "description": "Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-aed30af6",
-      "title": "Investment Advisor Sr",
-      "company": "PNC",
-      "location": "Palm Beach Gardens, FL; Boca Raton, FL; Doylestown, PA; +2 more",
-      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/FL---Palm-Beach-Gardens-33418/Investment-Advisor-Sr_R233382-1",
-      "description": "We are currently hiring a Senior Investment Advisor to manage client accounts and deliver tailored investment advice. You will support portfolio strategy and client satisfaction, requiring significant experience in investment management. Ideal candidates bring substantial expertise and a strong background in client relationship management.",
-      "postingDate": "2026-12-14T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Asset Management & Private Banking",
-        "Full-Time",
-        "source:workday",
-        "4 openings"
-      ],
-      "confidence": 0.76,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
