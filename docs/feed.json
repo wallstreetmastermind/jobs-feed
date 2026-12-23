@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-22T23:21:01Z",
+  "updatedAt": "2026-12-23T00:25:45Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -67029,33 +67029,6 @@
       "companyDetails": {
         "website": null,
         "description": "Flow Traders is looking for a Senior Quantitative Researcher to join us in our Hong Kong office. This is a unique opportunity to join a leading proprietary trading firm where quantitative research, technology, and an entrepreneurial culture are at the heart of our business. In this role, you will identify and develop new trading opportunities by leveraging Flow Traders’ advanced research capabilit",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-9b6199d7",
-      "title": "IPB - Trade Execution Specialist - LATAM/GFG",
-      "company": "J.P. Morgan",
-      "location": "Miami, FL",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815551",
-      "description": "This is an exciting opportunity for you to join a dynamic, diverse team within J.P Morgan’s LATAM & GFG Private Banking business. ",
-      "postingDate": "2026-12-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Client Advisory",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.84,
-      "score": 83,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
