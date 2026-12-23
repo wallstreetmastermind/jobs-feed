@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T04:27:07Z",
+  "updatedAt": "2026-12-23T05:21:51Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -18106,36 +18106,6 @@
       }
     },
     {
-      "jobId": "wsmm-oraclecloud-0e9be2aa",
-      "title": "2027 - Commercial & Investment Bank - Global Investment Banking Summer Associate Program",
-      "company": "J.P. Morgan",
-      "location": "New York, NY; San Francisco, CA; Chicago, IL; +2 more",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784644",
-      "description": "Spend your summer working alongside the top professionals in the business to come up with solutions that shape the global economy",
-      "postingDate": "2026-09-02T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Associates",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:oraclecloud",
-        "source:public_trackers"
-      ],
-      "confidence": 0.99,
-      "score": 98,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-oleeo-17911873",
       "title": "2027 Investment Banking Off-Cycle Internship - Madrid, Country Coverage Team (February/August start)",
       "company": "Jefferies",
@@ -20634,33 +20604,6 @@
         "source:linkedin_jobs"
       ],
       "confidence": 0.95,
-      "score": 97,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-120df541",
-      "title": "Public Sector Group – Sovereign Advisory Analyst, London",
-      "company": "J.P. Morgan",
-      "location": "LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808270",
-      "description": "Exciting opportunity to join our Sovereign Advisory team in London",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Analysts",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.96,
       "score": 97,
       "companyDetails": {
         "website": null,
@@ -53123,32 +53066,6 @@
       "companyDetails": {
         "website": null,
         "description": "IMC Americas, Inc. has multiple openings for Quantitative Researcher (REQ ID: 4528527101 ) in Chicago, IL and New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-8899e939",
-      "title": "Intern",
-      "company": "Neuberger Berman",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/Hong-Kong/Intern_R0012540",
-      "description": "<p><strong>Intern</strong> at Neuberger Berman. Location: Hong Kong, Hong Kong.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-21T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Internship",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Full details are on the firm's posting — apply via the link above.",
         "logo": null
       }
     },
