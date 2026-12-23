@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T07:22:54Z",
+  "updatedAt": "2026-12-23T08:25:15Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -80516,32 +80516,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-e64d840f",
-      "title": "Senior Associate, Credit - Valuations",
-      "company": "Blue Owl",
-      "location": "Short Hills, NJ",
-      "url": "https://blueowl.wd1.myworkdayjobs.com/blueowl/job/Short-Hills-NJ/Senior-Associate--Credit---Valuations_R-102455",
-      "description": "<p><strong>Senior Associate, Credit - Valuations</strong> at Blue Owl. Location: Short Hills, NJ.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Valuation",
-      "jobTags": [
-        "Other",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.96,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Senior Associate, Credit - Valuations at Blue Owl. Location: Short Hills, NJ.",
         "logo": null
       }
     },
