@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T06:26:52Z",
+  "updatedAt": "2026-12-23T07:22:54Z",
   "jobs": [
     {
       "jobId": "wsmm-lever-ea0e43c0",
@@ -62912,6 +62912,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-2f8ba1aa",
+      "title": "Blackstone Credit & Insurance, ABF Associate",
+      "company": "Blackstone",
+      "location": "New York, NY",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Careers/job/New-York/Blackstone-Credit---Insurance--ABF-Associate_46533-1",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Credit",
+      "jobTags": [
+        "PC",
+        "source:workday"
+      ],
+      "confidence": 0.92,
+      "score": 85,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-217d6303",
       "title": "Investment Research Analyst",
       "company": "Nasdaq",
@@ -71747,6 +71772,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.95,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-09f74f98",
+      "title": "Global Banking & Markets, Quantitative Volatility Trader, Associate, Hong Kong",
+      "company": "Goldman Sachs",
+      "location": "Hong Kong, Hong Kong",
+      "url": "https://higher.gs.com/roles/187283",
+      "description": "Global Banking & Markets\nTrading",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Global Banking & Markets",
+        "source:goldman"
+      ],
+      "confidence": 0.99,
       "score": 82,
       "companyDetails": {
         "website": null,
