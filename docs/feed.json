@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T00:23:08Z",
+  "updatedAt": "2026-12-24T03:21:20Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -33777,6 +33777,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-e1cabbba",
+      "title": "Associate - Business Services - London",
+      "company": "Moelis",
+      "location": "London, United Kingdom",
+      "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/London/Associate---Business-Services---London_REQ102382",
+      "description": "",
+      "postingDate": "2026-12-24T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-b245fdcd",
       "title": "Index Insights QIS and Derivatives Senior Specialist",
       "company": "Nasdaq",
@@ -38215,32 +38240,6 @@
       "companyDetails": {
         "website": null,
         "description": "Senior Analyst / Junior Associate - Strategic Advisory (FIG) at PJT Partners. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-29427f22",
-      "title": "Analyst/Associate, Investment Banking - Infrastructure - London",
-      "company": "Moelis",
-      "location": "London, United Kingdom",
-      "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/London/Associate--Investment-Banking---Infrastructure---London_REQ102328",
-      "description": "<p><strong>Analyst/Associate, Investment Banking - Infrastructure - London</strong> at Moelis. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/Associate, Investment Banking - Infrastructure - London at Moelis. Location: London, United Kingdom.",
         "logo": null
       }
     },
@@ -52781,32 +52780,6 @@
       "companyDetails": {
         "website": null,
         "description": "Credit Secondaries Analyst - Strategic Partners at Blackstone. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-cc5f4510",
-      "title": "Business Services - Associate",
-      "company": "Moelis",
-      "location": "London, United Kingdom",
-      "url": "https://moelis.wd1.myworkdayjobs.com/Experienced-Hires/job/London/Business-Services---Associate_REQ102321",
-      "description": "<p><strong>Business Services - Associate</strong> at Moelis. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.93,
-      "score": 88,
-      "companyDetails": {
-        "website": null,
-        "description": "Business Services - Associate at Moelis. Location: London, United Kingdom.",
         "logo": null
       }
     },
