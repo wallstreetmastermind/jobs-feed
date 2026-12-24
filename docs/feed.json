@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T03:21:20Z",
+  "updatedAt": "2026-12-24T04:24:23Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -17670,6 +17670,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-4ccfe1dd",
+      "title": "Investment Banking Analyst/ Associate - Greece & Cyprus Coverage",
+      "company": "Bank of America",
+      "location": "London, United Kingdom",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26023179/investment-banking-analyst-associate-greece-cyprus-coverage-london-united-kingdom",
+      "description": "",
+      "postingDate": "2026-11-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Country Coverage",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-linkedin_jobs-93cc89be",
       "title": "M&A & Debt Advisory Senior Analyst/Associate - Energy & Infra | Ref. 100889",
       "company": "WeHunt",
@@ -21683,6 +21709,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-846a7f17",
+      "title": "Investment Banking Associate, Financial Institutions Group, Global Investment Banking, Sydney",
+      "company": "Bank of America",
+      "location": "Melbourne, Australia; 120 Collins St (905802), Melbourne,, Australia",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26024928/investment-banking-associate-financial-institutions-group-global-investment-banking-sydney-multiple-locations",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Financial Institutions",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-d4d0b902",
       "title": "Investment Banking Associate | Technology",
       "company": "Houlihan Lokey",
@@ -22370,58 +22422,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-ec1913a6",
-      "title": "Associate - GIB",
-      "company": "Bank of America",
-      "location": "San Francisco, CA",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/San-Francisco/Associate---GIB_26046528-1",
-      "description": "<p><strong>Associate - GIB</strong> at Bank of America. Location: San Francisco, CA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.98,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate - GIB at Bank of America. Location: San Francisco, CA.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-e94fadaa",
-      "title": "Associate – Cap Mkts",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Associate---Cap-Mkts_26046499-1",
-      "description": "<p><strong>Associate – Cap Mkts</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.98,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate – Cap Mkts at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-e5d49181",
       "title": "2027 Blackstone Credit and Insurance, Private Credit Strategies Associate (New York)",
       "company": "Blackstone",
@@ -22442,6 +22442,32 @@
         "source:efinancialcareers"
       ],
       "confidence": 1.0,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-9e22bb57",
+      "title": "Associate - GIB",
+      "company": "Bank of America",
+      "location": "San Francisco, CA",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26046528/associate-gib-san-francisco-california-united-states",
+      "description": "",
+      "postingDate": "2026-12-17T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Regional Investment Banking",
+        "source:workday"
+      ],
+      "confidence": 0.99,
       "score": 96,
       "companyDetails": {
         "website": null,
@@ -25397,6 +25423,32 @@
         "source:efinancialcareers"
       ],
       "confidence": 1.0,
+      "score": 95,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-f940198b",
+      "title": "Associate – Cap Mkts",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26046499/associate-cap-mkts-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-12-17T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Rates & Fx Origination",
+        "source:workday"
+      ],
+      "confidence": 0.95,
       "score": 95,
       "companyDetails": {
         "website": null,
@@ -31898,33 +31950,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-c6326278",
-      "title": "Analyst/ Associate - Equity Research, US Biopharma (Large-Cap & Mid-Cap)",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Analyst--Associate---Equity-Research--US-Biopharma--Large-Cap---Mid-Cap-_26014984",
-      "description": "<p><strong>Analyst/ Associate - Equity Research, US Biopharma (Large-Cap & Mid-Cap)</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-21T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 93,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/ Associate - Equity Research, US Biopharma (Large-Cap & Mid-Cap) at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-e649b3b7",
       "title": "Global Software / TMT Equity Research Analyst",
       "company": "Strachan Clark",
@@ -35015,6 +35040,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-1b654705",
+      "title": "Corporate Credit Research Analyst",
+      "company": "Bank of America",
+      "location": "London, United Kingdom",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26025195/corporate-credit-research-analyst-london-united-kingdom",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "Other",
+        "Global Credit Research",
+        "source:workday"
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-aea3acea",
       "title": "Asset Based Finance - CRE Debt Associate",
       "company": "Sixth Street",
@@ -35113,6 +35164,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.9,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-f341c949",
+      "title": "Associate: Global Research, Commodity Analyst",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26032946/associate-global-research-commodity-analyst-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-12-09T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Glb Commodities & Derivatives Rsch",
+        "source:workday"
+      ],
+      "confidence": 0.96,
       "score": 92,
       "companyDetails": {
         "website": null,
@@ -48186,6 +48263,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-6a935c3f",
+      "title": "Analyst/ Associate: Equity Research, Metals & Mining",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26032227/analyst-associate-equity-research-metals-mining-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-11-04T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Americas Research",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 89,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-c007da46",
       "title": "Senior Analyst - Associate, Financial Advisory (New York and San Francisco)",
       "company": "ICONIQ Capital",
@@ -48324,6 +48427,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-f7c96e8b",
+      "title": "Analyst/ Associate - Equity Research, IT Hardware & Technology Supply Chain",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26020844/analyst-associate-equity-research-it-hardware-technology-supply-chain-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-10-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Americas Research",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 89,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-oraclecloud-804dccab",
       "title": "EMEA Equity Research - Real Estate - Analyst or Associate",
       "company": "J.P. Morgan",
@@ -48374,6 +48503,32 @@
       "companyDetails": {
         "website": null,
         "description": "Aspect Capital is a London-based quantitative investment manager that uses systematic models to trade global financial markets. Founded in 1997, the firm applies statistical and machine learning techniques to a wide range of liquid instruments including futures, currencies, and equities. Aspect is known for its managed futures strategies and its emphasis on research, transparency, and technology. ",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ab3c6e43",
+      "title": "Associate Healthcare Equity Research Analyst. Global Research, Sydney, Australia",
+      "company": "Bank of America",
+      "location": "Sydney, Australia",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26037065/associate-healthcare-equity-research-analyst-global-research-sydney-australia-sydney-australia",
+      "description": "",
+      "postingDate": "2026-10-08T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Asia Pac Research",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 89,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -55697,6 +55852,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-4112b966",
+      "title": "Analst/Associate: Equity Research - Aerospace and Defense Electronics",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26036922/analst-associate-equity-research-aerospace-and-defense-electronics-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-10-07T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Americas Research",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-adventis-fec8330e",
       "title": "Internship – Private Wealth Management (Bowling Green, KY Summer 2027)",
       "company": "Baird",
@@ -56024,6 +56205,32 @@
       "companyDetails": {
         "website": null,
         "description": "Citadel is a global financial institution operating one of the world’s largest and most successful hedge funds, alongside a leading market-making business through Citadel Securities. Founded in 1990 by Kenneth Griffin and headquartered in Miami, the firm manages capital across equities, credit, commodities, and global macro strategies. Citadel is known for its research-intensive, data-driven appro",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-7821ff31",
+      "title": "Analyst/ Associate - Equity Research, US Biopharma (Large-Cap & Mid-Cap)",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26014984/analyst-associate-equity-research-us-biopharma-large-cap-mid-cap-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-04-27T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Americas Research",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -56449,110 +56656,6 @@
       "companyDetails": {
         "website": null,
         "description": "TMM Associate - Frankfurt (German Speaking) at Triton Partners. Location: Frankfurt, Germany.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-05c5a928",
-      "title": "Analyst/Associate: Equity Research –Telecommunication, Data Center and Tower",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Analyst-Associate--Equity-Research---Telecommunication--Comm-Infrastructure-and-Comm-Software_26033549",
-      "description": "<p><strong>Analyst/Associate: Equity Research –Telecommunication, Data Center and Tower</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/Associate: Equity Research –Telecommunication, Data Center and Tower at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-0c37d184",
-      "title": "Analyst/ Associate: Equity Research, Metals & Mining",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Analyst--Associate--Equity-Research--Metals---Mining_26032227",
-      "description": "<p><strong>Analyst/ Associate: Equity Research, Metals & Mining</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/ Associate: Equity Research, Metals & Mining at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-da21011f",
-      "title": "Analyst/ Associate - Equity Research, IT Hardware & Technology Supply Chain",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Associate--VP---Equity-Research--IT-Hardware---Technology-Supply-Chain_26020844",
-      "description": "<p><strong>Analyst/ Associate - Equity Research, IT Hardware & Technology Supply Chain</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/ Associate - Equity Research, IT Hardware & Technology Supply Chain at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-6965b807",
-      "title": "Analyst/ Associate: Equity Research, Gaming & Lodging",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Analyst--Associate--Equity-Research--Gaming---Lodging_26033603",
-      "description": "<p><strong>Analyst/ Associate: Equity Research, Gaming & Lodging</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/ Associate: Equity Research, Gaming & Lodging at Bank of America. Location: New York, NY.",
         "logo": null
       }
     },
@@ -57353,33 +57456,6 @@
       }
     },
     {
-      "jobId": "wsmm-greenhouse-0f55a95b",
-      "title": "Y Analytics, Climate Impact, Associate",
-      "company": "TPG Capital",
-      "location": "Washington, DC",
-      "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/8041646003",
-      "description": "<p><strong>About TPG</strong></p>\n<p>TPG is a leading global alternative asset management firm, founded in San Francisco in 1992. TPG invests across a broadly diversified set of strategies, including private equity, impact, credit, real estate, and market solutions, and our unique strategy is driven by collaboration, innovation, and inclusion. Our teams combine deep product and sector experience with broad capabilities and expertise to develop differentiated insights and add value for our fund investors, portfolio companies, management teams, and communities.</p>\n<p>TPG’s success depends on our people, and we build and sustain our world-class team by creating an inclusive, supportive culture within the firm that seeks excellence and encourages humility and transparency. The quality of our investments and our ability to build great companies depend on the originality of our insights. Reaching our firm’s full potential means supporting every team member to bring the fullness of their unique perspective to their work and to our community. We are committed to a diverse, equitable, and inclusive workplace to foster diversity of thought and reflect the breadth of our limited partners and portfolio companies</p>\n<p><strong>About Y Analytics</strong></p>\n<p><a href=\"https://yanalytics.org/\">Y Analytics</a> is <a href=\"https://www.tpg.com/\">TPG's i</a>nnovative internal capability, purpose-built to understand and improve the environmental and social impacts of deployed capital, in alignment with value creation opportunities.</p>\n<p>Y Analytics was launched in parallel to <a href=\"https://therisefund.com/\">The Rise Fund</a> and founded in partnership with TPG/Rise to provide best-in-class insights and tools that improve capital allocation decisions. Our rigorous approach to impact assessment and management draws on evidentiary academic and economic research, enabling greater use of evidence in capital allocation decision-making and impact valuation.</p>\n<p>Today, Y Analytics directly supports impact assessments and decision-making for The Rise Fund, the <a href=\"https://www.tpg.com/platforms/impact/rise-climate\">TPG Rise Climate Fund</a>, and other TPG companies/vehicles with impact objectives. Y Analytics’ mandate also covers responsible investing and sustainability across TPG’s firm and portfolio. We support TPG and its portfolio companies by assessing sustainability performance and advising on risk mitigation and value-creation opportunities.</p>\n<p>As we continue to grow, we are leveraging our capabilities in new and innovative ways and sharing our learnings with the broader investment and research communities.</p>\n<p><strong>Description of Position</strong></p>\n<p>TPG has an exciting opportunity to join its Y Analytics team in D.C. The Climate Impact Associate will be responsible for impact assessments and decision-making support provided to The Rise Fund and TPG Rise Climate. The associate will delve deeply into Rise’s climate and energy transition-related thematic areas, such as power, transport, industrials, adaptation, and resilience.</p>\n<p><strong>Principal Responsibilities</strong></p>\n<ul>\n<li>Conducting impact-related assessments (diligence and ex-post evaluation and advisory) of potential investments and portfolio companies for The Rise Platform. This work includes desk research, research interpretation, data analysis, and modeling to quantify the potential environmental and social impact of a company. The work requires an inquisitive mindset and the ability to think deeply, logically, and critically about nuances in impact.  </li>\n<li>Communicating with deal team professionals on active deals, with the rigor and turnaround times of private equity deal flow. The associate must deliver high-quality deliverables at a fast pace in line with TPG’s private equity diligence cycle. This requires strong attention to detail, the ability to work efficiently and identify what truly matters, and a pragmatic client service orientation. </li>\n<li>Other research and content development as needed. The associate will play a cross-functional role on the Y Analytics team and will help support our continued growth. Additional responsibilities may include: conducting research deep dives and analysis related to a particular climate impact sector or research theme, driving a critical operational or organizational team function, etc. </li>\n</ul>\n<p><strong>Requirements</strong></p>\n<ul>\n<li><strong>Undergraduate degree <u>plus</u> a minimum of 2 years of full-time work experience. </strong>Ideal candidate will have at least 1 year of experience in consulting, financial services, research and analytics, international development, or climate impact focused professional services, ideally in climate and energy transition related areas. The position is also a strong match for candidates with a master’s or other graduate degree. </li>\n<li><strong>Strong strategic thinking and problem-solving:</strong> must be able to navigate challenges with creative problem-solving ability and a can-do attitude. This includes being able to work under tight timelines with incomplete information and wading through ambiguity in order to produce actionable, decision-relevant insights and recommendations.</li>\n<li><strong>Ability to find, interpret and synthesize research studies of a highly quantitative nature under tight timelines,</strong> such as life cycle assessments (LCAs), various sector decarbonization scenarios, and microeconomic research. Experience contributing to academic research and/or performing literature reviews is a plus. </li>\n<li><strong>Strong client relationship management skills and experience</strong>.</li>\n<li><strong>Intellectual curiosity and ability to analyze companies in multiple industries/sectors, </strong>across climate and energy-related sectors and social impact sectors. </li>\n<li><strong>Exceptional quantitative analytics capabilities:</strong> must be able to efficiently and accurately build quantitative models to analyze impact using research, company data, and third-party data. </li>\n<li><strong>Exceptional written and verbal communication:</strong> must be able to synthesize findings from research and data analysis in presentations and written documents, and communicate these to internal and external senior executives.</li>\n<li><strong>Ability to produce polished and client-ready deliverables, </strong>including skilled use of MS PowerPoint.</li>\n<li><strong>Demonstrated ownership and self-direction: </strong>must be able to drive work forward independently, self-guide research and manage projects, and deliver top quality, highly polished outputs by set deadlines. </li>\n<li><strong>Highly collaborative: </strong>must be a strong team player who is effective in a fast-paced, teamwork- heavy, cross-functional environment.</li>\n<li><strong>Commitment to Y Analytics’ mission </strong>to improve the future of humanity and our planet through effective capital allocation for the greater good. </li>\n<li><strong>Alignment to team values,</strong> including appreciation for diversity of people, experiences, and opinions; sense of humility and humor; and commitment to fairness and ethical behavior.</li>\n<li><strong>Employment-based immigration sponsorship is not</strong> <strong>available for this position.</strong></li>\n</ul>\n<p><em>TPG is an equal employment opportunity employer that provides equal employment opportunities to all employees and applicants without regard to age, race, religion, color, national origin, ancestry, sex, sexual orientation, gender (including gender identity and expression), alienage or citizenship status, military or veteran status, physical or mental disability, medical condition, genetic information, pregnancy status, breastfeeding (or related medical conditions), familial status, caregiver status, or any other category protected by applicable federal, state, or local laws.</em></p>",
-      "postingDate": "2026-12-16T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Y Analytics",
-        "Full-Time",
-        "source:greenhouse"
-      ],
-      "confidence": 0.7,
-      "score": 86,
-      "companyDetails": {
-        "website": null,
-        "description": "TPG is a leading global alternative asset management firm, founded in San Francisco in 1992. TPG invests across a broadly diversified set of strategies, including private equity, impact, credit, real estate, and market solutions, and our unique strategy is driven by collaboration, innovation, and inclusion. Our teams combine deep product and sector experience with broad capabilities and expertise ",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-greenhouse-87719ecf",
       "title": "Equity Options Volatility Trader",
       "company": "IMC Trading",
@@ -57615,6 +57691,32 @@
       "companyDetails": {
         "website": null,
         "description": "Investment Analyst - Operational Due Diligence at SEI Investments. Location: USA - PA - Oaks.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-47492358",
+      "title": "Real Estate Syndications Analyst",
+      "company": "Bank of America",
+      "location": "Charlotte, NC",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26044023/real-estate-syndications-analyst-charlotte-north-carolina-united-states",
+      "description": "",
+      "postingDate": "2026-12-07T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "Ficc Trading",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -59261,6 +59363,58 @@
       "companyDetails": {
         "website": null,
         "description": "Tower Research Capital is a leading quantitative trading firm founded in 1998. Tower has built its business on a high-performance platform and independent trading teams. We have a 25+ year track record of innovation and a reputation for discovering unique market opportunities. Tower is home to some of the world’s best systematic trading and engineering talent. We empower portfolio managers to buil",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ad04486d",
+      "title": "Analyst/Associate: Equity Research –Telecommunication, Data Center and Tower",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26033549/analyst-associate-equity-research-telecommunication-data-center-and-tower-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-09-14T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Primary Research Predictive Analysis",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-bfc8f78b",
+      "title": "Analyst/ Associate: Equity Research, Gaming & Lodging",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26033603/analyst-associate-equity-research-gaming-lodging-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-09-11T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Primary Research Predictive Analysis",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -60951,6 +61105,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-fa029f14",
+      "title": "SAG Sr Credit Analyst",
+      "company": "Bank of America",
+      "location": "Dallas, TX; One Bryant Park, New York, New York, US; 100 N Tryon St (Nc1007), Charlotte, North Carolina, US",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26042558/sag-sr-credit-analyst-multiple-locations",
+      "description": "",
+      "postingDate": "2026-11-17T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Credit",
+      "jobTags": [
+        "PC",
+        "Sag Admin And Asset Sales",
+        "source:workday"
+      ],
+      "confidence": 0.75,
+      "score": 85,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-oraclecloud-e773e1ba",
       "title": "Investment Banking - EMEA Real Estate - Analyst / Associate - London",
       "company": "J.P. Morgan",
@@ -62515,6 +62695,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-603c5063",
+      "title": "Associate - Equity Research, SMid/ Large Cap Biotech",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/25044049/associate-equity-research-smid-large-cap-biotech-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-06-02T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Americas Research",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 85,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-trackr-cb00b580",
       "title": "Investment Management Intern - Summer 2027",
       "company": "D. E. Shaw",
@@ -63019,58 +63225,6 @@
       "companyDetails": {
         "website": null,
         "description": "Equity Research Associate - Biotech at Truist. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-1f1b21e1",
-      "title": "Analst/Associate: Equity Research - Aerospace and Defense Electronics",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/ANA-ASO--Equity-Research---Aerospace-and-Defense-Electronics_26036922",
-      "description": "<p><strong>Analst/Associate: Equity Research - Aerospace and Defense Electronics</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": "Analst/Associate: Equity Research - Aerospace and Defense Electronics at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-53d93bc5",
-      "title": "Associate - Equity Research, SMid/ Large Cap Biotech",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Associate---Equity-Research--SMid-Biotech_25044049",
-      "description": "<p><strong>Associate - Equity Research, SMid/ Large Cap Biotech</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate - Equity Research, SMid/ Large Cap Biotech at Bank of America. Location: New York, NY.",
         "logo": null
       }
     },
@@ -73270,6 +73424,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-bfa4fcc1",
+      "title": "ISG UHNW Portfolio Strategist",
+      "company": "Bank of America",
+      "location": "San Francisco, CA",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26044753/isg-uhnw-portfolio-strategist-san-francisco-california-united-states",
+      "description": "",
+      "postingDate": "2026-12-07T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Wealth Management Specialist",
+        "source:workday"
+      ],
+      "confidence": 0.91,
+      "score": 81,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-bb3ee171",
       "title": "Summer 2028 Financial Analyst (Class of 2029), Transaction Opinions - Multiple Locations",
       "company": "Houlihan Lokey",
@@ -78012,6 +78192,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-6471d93d",
+      "title": "Private Bank Portfolio Implementation Manager",
+      "company": "Bank of America",
+      "location": "East Hartford, Connecticut, US; 101 E Kennedy Blvd, Tampa, Florida, US; 101 E River Dr, East Hartford, Connecticut, US",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26045988/private-bank-portfolio-implementation-manager-multiple-locations",
+      "description": "",
+      "postingDate": "2026-12-21T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "PB-ps-investments",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 79,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-0cd70995",
       "title": "Financial Analyst, Dispute Resolution Consulting",
       "company": "Houlihan Lokey",
@@ -79703,6 +79909,32 @@
       "companyDetails": {
         "website": null,
         "description": "Manager, Investment Fund Services at SEI Investments. Location: USA - PA - Oaks.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-0f5fa706",
+      "title": "Associate, Regional Economist (Asia) & Korea Economist, Global Research, Hong Kong",
+      "company": "Bank of America",
+      "location": "Hong Kong Island, Hong Kong",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26039532/associate-regional-economist-asia-korea-economist-global-research-hong-kong-hong-kong-island-hong-kong",
+      "description": "",
+      "postingDate": "2026-12-01T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Other Finance",
+      "jobTags": [
+        "Other",
+        "Global Economics",
+        "source:workday"
+      ],
+      "confidence": 0.92,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -82234,32 +82466,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-8b3922d5",
-      "title": "Quantitative Finance Analyst",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Quantitative-Finance-Analyst_26039426-2",
-      "description": "<p><strong>Quantitative Finance Analyst</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.72,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Quantitative Finance Analyst at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-aae2715f",
       "title": "Investment Manager, Private Equity Real Estate",
       "company": "Barings",
@@ -83067,6 +83273,33 @@
       "companyDetails": {
         "website": null,
         "description": "The Bank of England is the central bank of the United Kingdom and has served as the country’s monetary authority since its founding in 1694. Based in London, it is responsible for maintaining financial stability, setting interest rates, and issuing the UK’s currency. The Bank also regulates and supervises key parts of the financial system and acts as lender of last resort in times of market stress",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ebe990fa",
+      "title": "Private Wealth Investment Management Specialist",
+      "company": "Bank of America",
+      "location": "Chicago, IL; Columbia, South Carolina, US",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26036070/private-wealth-investment-management-specialist-chicago-illinois-united-states",
+      "description": "",
+      "postingDate": "2026-12-11T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Central Pwm",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.9,
+      "score": 76,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -84521,6 +84754,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-e304e466",
+      "title": "Senior Investment Manager",
+      "company": "Bank of America",
+      "location": "Chicago, IL",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26011135/senior-investment-manager-chicago-illinois-united-states",
+      "description": "",
+      "postingDate": "2026-10-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Central Division",
+        "source:workday"
+      ],
+      "confidence": 0.78,
+      "score": 74,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-phenom-945558bc",
       "title": "Alternative Investment Strategist",
       "company": "RBC Capital Markets",
@@ -84782,32 +85041,6 @@
       "companyDetails": {
         "website": null,
         "description": "2-Year Associate, Global Credit Management at Carlyle. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-5dba90c8",
-      "title": "Senior Investment Manager",
-      "company": "Bank of America",
-      "location": "Chicago, IL",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/Chicago/Senior-Investment-Manager_26011135-1",
-      "description": "<p><strong>Senior Investment Manager</strong> at Bank of America. Location: Chicago, IL.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.86,
-      "score": 74,
-      "companyDetails": {
-        "website": null,
-        "description": "Senior Investment Manager at Bank of America. Location: Chicago, IL.",
         "logo": null
       }
     },
@@ -85453,6 +85686,58 @@
       }
     },
     {
+      "jobId": "wsmm-workday-fcbf1d27",
+      "title": "Credit Officer I-Global Infrastructure Credit",
+      "company": "Bank of America",
+      "location": "New York, NY; 100 Federal St, Boston, Massachusetts, US; 620 S Tryon St, Charlotte, North Carolina, US",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26046003/credit-officer-i-global-infrastructure-credit-multiple-locations",
+      "description": "",
+      "postingDate": "2026-12-15T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Other Finance",
+      "jobTags": [
+        "Other",
+        "Gic Tax Equity Underwriting",
+        "source:workday"
+      ],
+      "confidence": 0.82,
+      "score": 72,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-dd7d9b7b",
+      "title": "Credit Underwriter I-Global Infrastructure Credit",
+      "company": "Bank of America",
+      "location": "New York, NY; 100 Federal St, Boston, Massachusetts, US; 620 S Tryon St, Charlotte, North Carolina, US",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26046010/credit-underwriter-i-global-infrastructure-credit-multiple-locations",
+      "description": "",
+      "postingDate": "2026-12-15T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Other Finance",
+      "jobTags": [
+        "Other",
+        "Gic Tax Equity Underwriting",
+        "source:workday"
+      ],
+      "confidence": 0.82,
+      "score": 72,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-6bf9931f",
       "title": "Manager, Accounting Policy",
       "company": "Carlyle",
@@ -85591,6 +85876,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-2f01857b",
+      "title": "ISG Capital Markets - New Issue Due Diligence Executive",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26035728/isg-capital-markets-new-issue-due-diligence-executive-new-york-new-york-united-states",
+      "description": "",
+      "postingDate": "2026-10-27T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Investment Products & Personal Retirement",
+        "source:workday"
+      ],
+      "confidence": 0.73,
+      "score": 72,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-trackr-be0a8beb",
       "title": "Summer 2027 Investor Solutions Group Intern",
       "company": "Harrison Street",
@@ -85616,6 +85927,32 @@
       "companyDetails": {
         "website": null,
         "description": "Harrison Street is a real assets investment manager based in Chicago, specialising in alternative real estate sectors driven by demographic and technological shifts. These include student housing, senior living, medical office, life sciences, storage, and data centres. The firm manages over $50 billion across core, value-add, and opportunistic strategies, with investments in North America and Euro",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-71426a71",
+      "title": "Investment Management Specialist",
+      "company": "Bank of America",
+      "location": "Pasadena, California, US",
+      "url": "https://careers.bankofamerica.com/en-us/job-detail/26035192/investment-management-specialist-pasadena-california-united-states",
+      "description": "",
+      "postingDate": "2026-09-25T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Pacific Coast Division",
+        "source:workday"
+      ],
+      "confidence": 0.7,
+      "score": 72,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
