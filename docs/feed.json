@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T06:28:58Z",
+  "updatedAt": "2026-12-24T08:23:00Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -50797,6 +50797,31 @@
         "source:linkedin_jobs"
       ],
       "confidence": 0.85,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-b32ac606",
+      "title": "Senior Associate, ABF/Asset-Backed Finance / Structured Credit",
+      "company": "Orix",
+      "location": "New York, NY",
+      "url": "https://orix.wd5.myworkdayjobs.com/External_ORIX/job/New-York-NY/Senior-Associate--ABF-Asset-Backed-Finance---Structured-Credit_R0004342",
+      "description": "",
+      "postingDate": "2026-12-23T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Credit",
+      "jobTags": [
+        "PC",
+        "source:workday"
+      ],
+      "confidence": 0.8,
       "score": 88,
       "companyDetails": {
         "website": null,
