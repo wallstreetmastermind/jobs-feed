@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T05:22:12Z",
+  "updatedAt": "2026-12-24T06:28:58Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -70850,32 +70850,6 @@
       "companyDetails": {
         "website": null,
         "description": "Associate, Valuations Associate at Chatham Financial. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-8b694158",
-      "title": "Associate, Active Investment Stewardship - Engagement & Voting",
-      "company": "BlackRock",
-      "location": "New York, NY",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/New-York-NY/Associate--Active-Investment-Stewardship---Engagement---Voting_R267419",
-      "description": "<p><strong>Associate, Active Investment Stewardship - Engagement & Voting</strong> at BlackRock. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.78,
-      "score": 82,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate, Active Investment Stewardship - Engagement & Voting at BlackRock. Location: New York, NY.",
         "logo": null
       }
     },
