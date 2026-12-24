@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T04:24:23Z",
+  "updatedAt": "2026-12-24T05:22:12Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -13359,6 +13359,31 @@
       ],
       "confidence": 1.0,
       "score": 99,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-5581c29b",
+      "title": "Investment Banking Senior Analyst | Consumer",
+      "company": "Houlihan Lokey",
+      "location": "Chicago, IL",
+      "url": "https://hl.wd1.myworkdayjobs.com/Lateral/job/Chicago-IL-USA/Investment-Banking-Senior-Analyst---Consumer_R3771",
+      "description": "",
+      "postingDate": "2026-12-24T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 98,
       "companyDetails": {
         "website": null,
         "description": null,
@@ -53124,32 +53149,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-1abf292f",
-      "title": "Research Analyst - Non-Investment Grade Credit",
-      "company": "Neuberger Berman",
-      "location": "Chicago, IL",
-      "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/Chicago-IL/Research-Analyst---Non-Investment-Grade-Credit_R0012592",
-      "description": "<p><strong>Research Analyst - Non-Investment Grade Credit</strong> at Neuberger Berman. Location: Chicago, IL.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Credit",
-      "jobTags": [
-        "PC",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.95,
-      "score": 88,
-      "companyDetails": {
-        "website": null,
-        "description": "Research Analyst - Non-Investment Grade Credit at Neuberger Berman. Location: Chicago, IL.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-ad5da838",
       "title": "Private Equity & Alternative Investments Senior Analyst",
       "company": "Truist",
@@ -66857,32 +66856,6 @@
       "companyDetails": {
         "website": null,
         "description": "Senior Associate, Specialty Finance at Neuberger Berman. Location: Redwood, CA.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-06c37fea",
-      "title": "Program Associate / Senior Associate – Marquee Brands",
-      "company": "Neuberger Berman",
-      "location": "New York, NY",
-      "url": "https://nb.wd1.myworkdayjobs.com/NBCareers/job/New-York-NY/Program-Associate---Senior-Associate---Marquee-Brands_R0012746",
-      "description": "<p><strong>Program Associate / Senior Associate – Marquee Brands</strong> at Neuberger Berman. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 84,
-      "companyDetails": {
-        "website": null,
-        "description": "Program Associate / Senior Associate – Marquee Brands at Neuberger Berman. Location: New York, NY.",
         "logo": null
       }
     },
