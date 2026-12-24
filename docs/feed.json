@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-23T22:22:48Z",
+  "updatedAt": "2026-12-24T00:23:08Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-64924a32",
@@ -48025,34 +48025,6 @@
       }
     },
     {
-      "jobId": "wsmm-oraclecloud-b80f6fab",
-      "title": "2027 Asset Management Investments - Equities - Analyst Training Program - London",
-      "company": "J.P. Morgan",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811189",
-      "description": "Please note that this opportunity is specifically within the Equities – IEG team within Asset Management.",
-      "postingDate": "2026-11-23T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Analysts",
-        "Full-Time",
-        "Cycle:2027",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.99,
-      "score": 89,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-greenhouse-c680a743",
       "title": "Quantitative Trading Analyst",
       "company": "DRW",
@@ -86160,32 +86132,6 @@
       "companyDetails": {
         "website": null,
         "description": "Associate - Diligence at Hilco Streambank LLC. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-05592950",
-      "title": "Valuation Manager",
-      "company": "Hamilton Lane",
-      "location": "2 Locations",
-      "url": "https://hamiltonlane.wd108.myworkdayjobs.com/search/job/Conshohocken-PA-USA/Valuation-Manager_R003059",
-      "description": "<p><strong>Valuation Manager</strong> at Hamilton Lane. Location: 2 Locations.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Valuation",
-      "jobTags": [
-        "Other",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.92,
-      "score": 72,
-      "companyDetails": {
-        "website": null,
-        "description": "Full details are on the firm's posting — apply via the link above.",
         "logo": null
       }
     },
