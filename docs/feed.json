@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T21:26:52Z",
+  "updatedAt": "2026-12-24T22:22:48Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-aa5e841c",
@@ -27183,6 +27183,31 @@
         "source:linkedin_jobs"
       ],
       "confidence": 0.99,
+      "score": 94,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-899a5e46",
+      "title": "Investment Analyst Opportunistic Credit",
+      "company": "PIMCO",
+      "location": "Newport Beach, CA",
+      "url": "https://pimco.wd1.myworkdayjobs.com/pimco-careers/job/Newport-Beach-CA-USA/Associate--Private-Strategies_R105590",
+      "description": "",
+      "postingDate": "2026-12-24T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Credit",
+      "jobTags": [
+        "PC",
+        "source:workday"
+      ],
+      "confidence": 0.98,
       "score": 94,
       "companyDetails": {
         "website": null,
