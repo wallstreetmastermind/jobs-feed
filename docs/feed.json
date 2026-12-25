@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-25T00:25:09Z",
+  "updatedAt": "2026-12-25T06:25:36Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-aa5e841c",
@@ -77873,32 +77873,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-5fb13cbe",
-      "title": "Prime Finance Trader",
-      "company": "Citi",
-      "location": "Multiple Locations",
-      "url": "https://jobs.citi.com/job/paris/prime-finance-trader/287/104166916624",
-      "description": "<p><strong>Prime Finance Trader</strong> at Citi. Location: Multiple Locations.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.98,
-      "score": 80,
-      "companyDetails": {
-        "website": null,
-        "description": "Full details are on the firm's posting — apply via the link above.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-c4401822",
       "title": "Trader, AVP",
       "company": "Citi",
@@ -83180,32 +83154,6 @@
       "companyDetails": {
         "website": null,
         "description": "Trading & Solutions Manager - C14 - HONG KONG at Citi. Location: Hong Kong, Hong Kong.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-eabf39c5",
-      "title": "Portfolio Financing and Optimization Trader",
-      "company": "Citi",
-      "location": "London, England, United Kingdom",
-      "url": "https://jobs.citi.com/job/london/portfolio-financing-and-optimization-trader/287/104377878016",
-      "description": "<p><strong>Portfolio Financing and Optimization Trader</strong> at Citi. Location: London, England, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Portfolio Financing and Optimization Trader at Citi. Location: London, England, United Kingdom.",
         "logo": null
       }
     },
