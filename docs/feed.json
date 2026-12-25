@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-24T22:22:48Z",
+  "updatedAt": "2026-12-25T00:25:09Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-aa5e841c",
@@ -13237,34 +13237,6 @@
         "source:efinancialcareers"
       ],
       "confidence": 1.0,
-      "score": 99,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-aa41569f",
-      "title": "2027 – Equity Research – Off-Cycle Internship Program – London (March-May)",
-      "company": "J.P. Morgan",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813508",
-      "description": "Lead market research, support trade ideas and get hands-on finance experience with training, mentoring and a path to a full-time role.",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Seasonal Employee",
-        "Off-Cycle Internship",
-        "Cycle:2027",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.99,
       "score": 99,
       "companyDetails": {
         "website": null,
