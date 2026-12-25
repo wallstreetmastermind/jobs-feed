@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-25T06:25:36Z",
+  "updatedAt": "2026-12-25T09:24:28Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-aa5e841c",
@@ -59243,32 +59243,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-3b7a853b",
-      "title": "Equity Research Associate – U.S. Financials – Brokers, Asset Managers & Trust Banks",
-      "company": "BMO Capital Markets",
-      "location": "New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Equity-Research-Associate---US-Financials---Brokers--Asset-Managers---Trust-Banks_R260026347",
-      "description": "We are currently hiring an Equity Research Associate to join our U.S. Financials team, focusing on developing and marketing equity research products. Collaborate with senior analysts and team members, analyze financial data, and communicate investment recommendations. Ideal for candidates with strong equity research experience and a passion for the stock market.",
-      "postingDate": "2026-10-14T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Customer Solutions",
-        "source:workday"
-      ],
-      "confidence": 0.97,
-      "score": 86,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-public_trackers-6f18b7e8",
       "title": "Quantitative Investment Intern",
       "company": "Acadian Asset Management",
@@ -73869,32 +73843,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-d7e9ab00",
-      "title": "Credit Quantitative Strategist",
-      "company": "Deutsche Bank",
-      "location": "London, United Kingdom",
-      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76057",
-      "description": "<p><strong>Credit Quantitative Strategist</strong> at Deutsche Bank. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-07T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.87,
-      "score": 81,
-      "companyDetails": {
-        "website": null,
-        "description": "Credit Quantitative Strategist at Deutsche Bank. Location: London, United Kingdom.",
         "logo": null
       }
     },
