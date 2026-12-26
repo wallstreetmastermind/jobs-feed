@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-26T04:22:45Z",
+  "updatedAt": "2026-12-26T05:23:55Z",
   "jobs": [
     {
       "jobId": "wsmm-greenhouse-67ae0be4",
@@ -60619,33 +60619,6 @@
         "source:workday"
       ],
       "confidence": 0.75,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-e773e1ba",
-      "title": "Investment Banking - EMEA Real Estate - Analyst / Associate - London",
-      "company": "J.P. Morgan",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210616021",
-      "description": "An exciting opportunity to join our EMEA Real Estate team based in London.",
-      "postingDate": "2026-11-10T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Associates",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 1.0,
       "score": 85,
       "companyDetails": {
         "website": null,
