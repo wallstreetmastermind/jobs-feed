@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-27T04:25:01Z",
+  "updatedAt": "2026-12-27T09:23:35Z",
   "jobs": [
     {
       "jobId": "wsmm-workday-d721fc99",
@@ -14980,33 +14980,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-5f3a1b3e",
-      "title": "Analyst, Industrials - Investment Banking",
-      "company": "BMO Capital Markets",
-      "location": "Chicago, IL; New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Industrials---Investment-Banking_R260020148",
-      "description": "We are looking for an Investment Banking Analyst to join our team at BMO Capital Markets. This role involves providing analytical support, developing financial models, and collaborating with stakeholders to deliver exceptional client experiences. If you have a strong background in finance and investment banking, we want to hear from you!",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 98,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-91458b51",
       "title": "2028 Summer Financial Analyst – Secondaries & Directs Advisory Groups (Class of 2029) - West Palm Beach",
       "company": "Houlihan Lokey",
@@ -22292,32 +22265,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-f126e8cb",
-      "title": "Associate, FIG Investment Banking - New York",
-      "company": "BMO Capital Markets",
-      "location": "New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Associate--FIG-Investment-Banking---New-York_R260000550-1",
-      "description": "We are expanding our team: As an Associate in FIG Investment Banking at BMO Capital Markets in New York, you will support client portfolio management and financial analysis, collaborating with deal teams to deliver innovative solutions. Ideal candidates bring significant investment banking experience and strong analytical skills.",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-greenhouse-d4cfebe6",
       "title": "Experienced Analyst, Asset-Backed Finance",
       "company": "Lincoln International",
@@ -28411,32 +28358,6 @@
       "companyDetails": {
         "website": null,
         "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-d84cf1c9",
-      "title": "Analyst/ Associate, Investment Banking - Montreal",
-      "company": "BMO Capital Markets",
-      "location": "MONTREAL, QC H2Y 1L6, Canada",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/MONTREAL-QC-CAN/Analyst--Associate--Investment-Banking---Montreal_R260010184",
-      "description": "We are seeking an experienced Analyst or Associate to join our Montreal Investment Banking team, providing sector expertise and innovative solutions to clients. You will collaborate on deal teams, generate client-focused financial solutions, and manage a diverse portfolio. Ideal candidates have investment banking experience and strong analytical skills.",
-      "postingDate": "2026-11-19T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
@@ -78512,6 +78433,31 @@
         "source:linkedin_jobs"
       ],
       "confidence": 0.8,
+      "score": 79,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-e72f3967",
+      "title": "Consultant Value & RIsk Advisory Hotels",
+      "company": "JLL",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Amsterdam-NLD/Consultant-Value---RIsk-Advisory-Hotels_REQ555255",
+      "description": "",
+      "postingDate": "2026-12-17T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.83,
       "score": 79,
       "companyDetails": {
         "website": null,
