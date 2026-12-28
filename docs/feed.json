@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-28T05:22:01Z",
+  "updatedAt": "2026-12-28T06:30:10Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-c5dfb716",
@@ -22021,33 +22021,6 @@
       "companyDetails": {
         "website": null,
         "description": "Investment Banking Associate, Industrials - New York at Moelis. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-7c9d747a",
-      "title": "Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group)",
-      "company": "Citi",
-      "location": "London, England, United Kingdom; London, United Kingdom",
-      "url": "https://jobs.citi.com/job/london/investment-banking-associate-financial-sponsors-financial-and-strategic-investors-group/287/104631995808",
-      "description": "<p><strong>Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group)</strong> at Citi. Location: London, England, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-16T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Associate – Financial Sponsors (Financial & Strategic Investors Group) at Citi. Location: London, England, United Kingdom.",
         "logo": null
       }
     },
@@ -83202,32 +83175,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-26d63623",
-      "title": "Trading & Solutions Manager - C14 - HONG KONG",
-      "company": "Citi",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://jobs.citi.com/job/hong-kong/trading-and-solutions-manager-c14-hong-kong/287/104631980544",
-      "description": "<p><strong>Trading & Solutions Manager - C14 - HONG KONG</strong> at Citi. Location: Hong Kong, Hong Kong.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.83,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Trading & Solutions Manager - C14 - HONG KONG at Citi. Location: Hong Kong, Hong Kong.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-37e5c617",
       "title": "PM, Diversified Strategies, EM Credit",
       "company": "Wellington Management",
@@ -85740,32 +85687,6 @@
         "source:workday"
       ],
       "confidence": 0.98,
-      "score": 74,
-      "companyDetails": {
-        "website": null,
-        "description": "Full details are on the firm's posting — apply via the link above.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-cc316a86",
-      "title": "Quantitative Analyst - AVP",
-      "company": "Citi",
-      "location": "New York, NY",
-      "url": "https://jobs.citi.com/job/new-york/quantitative-analyst-avp/287/103558274160",
-      "description": "<p><strong>Quantitative Analyst - AVP</strong> at Citi. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.62,
       "score": 74,
       "companyDetails": {
         "website": null,
