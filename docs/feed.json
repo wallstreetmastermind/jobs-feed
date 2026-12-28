@@ -1,7 +1,93 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-27T21:23:12Z",
+  "updatedAt": "2026-12-28T05:22:01Z",
   "jobs": [
+    {
+      "jobId": "wsmm-oraclecloud-c5dfb716",
+      "title": "2028 Global Investment Banking Summer Analyst Program – Calgary",
+      "company": "J.P. Morgan",
+      "location": "Calgary, AB, Canada",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813637",
+      "description": "Spend your summer alongside industry-leading professionals who contribute to high-profile transactions and drive growth globally.",
+      "postingDate": "2026-12-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Analysts",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.99,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-0b273a65",
+      "title": "2028 Global Investment Banking Sophomore Analyst Program - Latin America Advisory",
+      "company": "J.P. Morgan",
+      "location": "New York, NY",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815231",
+      "description": "Spend your summer alongside industry-leading professionals who contribute to high-profile transactions and drive growth globally.",
+      "postingDate": "2026-12-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Analysts",
+        "Graduate / Analyst Program",
+        "Cycle:2028",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.99,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-31c6ba1f",
+      "title": "2028 Global Investment Banking Summer Analyst Program",
+      "company": "J.P. Morgan",
+      "location": "New York, NY",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816694",
+      "description": "Spend your summer alongside industry-leading professionals who contribute to high-profile transactions and drive growth globally.",
+      "postingDate": "2026-12-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Analysts",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.99,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
     {
       "jobId": "wsmm-workday-d721fc99",
       "title": "6-Month Off-Cycle Internship - Corporate Finance (M&A)",
