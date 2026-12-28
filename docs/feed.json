@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-28T06:30:10Z",
+  "updatedAt": "2026-12-28T09:24:31Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-c5dfb716",
@@ -6674,32 +6674,6 @@
       "companyDetails": {
         "website": null,
         "description": "HSBC has opened 2 new 2028 Investment Banking internship applications!",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-984eb6cd",
-      "title": "O&A Benelux Coverage Seasonal Intern (f/m/x)",
-      "company": "Deutsche Bank",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/O-A-Benelux-Coverage-Seasonal-Intern--f-m-x-_R0453348",
-      "description": "",
-      "postingDate": "2026-12-02T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Internship",
-        "source:workday"
-      ],
-      "confidence": 0.98,
-      "score": 100,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
@@ -17190,11 +17164,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-16282487",
+      "jobId": "wsmm-workday-035d7448",
       "title": "2027 Graduate Programme - DCM & Syndicate Analyst (f/m/x)",
       "company": "Deutsche Bank",
-      "location": "Zürich Uraniastrasse 9",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Zrich-Uraniastrasse-9/XMLNAME-2027-Graduate-Programme---DCM---Syndicate-Analyst--f-m-x-_R0453097",
+      "location": "Zurich, Switzerland",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77000",
       "description": "",
       "postingDate": "2026-12-03T00:00:00Z",
       "deadline": null,
@@ -17208,7 +17182,7 @@
         "Cycle:2027",
         "source:workday"
       ],
-      "confidence": 0.99,
+      "confidence": 1.0,
       "score": 98,
       "companyDetails": {
         "website": null,
@@ -17321,6 +17295,32 @@
       "companyDetails": {
         "website": null,
         "description": "Private Equity; Real Estate. Class of 2029. All Candidates. 2028 Real Estate Summer Intern, Acquisitions",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-2930e003",
+      "title": "O&A Benelux Coverage Seasonal Intern (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75947",
+      "description": "",
+      "postingDate": "2026-12-02T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Internship",
+        "source:workday"
+      ],
+      "confidence": 0.94,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -21920,11 +21920,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-21bcfd54",
+      "jobId": "wsmm-workday-32c30d77",
       "title": "Investment Banking and Capital Markets-Banker- Biopharma Healthcare Associate",
       "company": "Deutsche Bank",
       "location": "New York, NY",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Investment-Banking-and-Capital-Markets-Banker-Healthcare-Associate_R0441015",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75418",
       "description": "",
       "postingDate": "2026-12-18T00:00:00Z",
       "deadline": null,
@@ -21934,9 +21934,10 @@
       "category": "Investment Banking",
       "jobTags": [
         "IB",
+        "Full-Time",
         "source:workday"
       ],
-      "confidence": 1.0,
+      "confidence": 0.99,
       "score": 96,
       "companyDetails": {
         "website": null,
@@ -22209,11 +22210,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-ab55a9e1",
-      "title": "Investment Banking and Capital Markets–Banker–Fintech Associate",
+      "jobId": "wsmm-workday-1fb7842b",
+      "title": "Investment Banking and Capital Markets – Banker – Mergers & Acquisitions (M&A) Associate",
       "company": "Deutsche Bank",
       "location": "New York, NY",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Investment-Banking-and-Capital-Markets-Banker-Fintech-Associate_R0461225",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77196",
       "description": "",
       "postingDate": "2026-12-14T00:00:00Z",
       "deadline": null,
@@ -22223,9 +22224,36 @@
       "category": "Investment Banking",
       "jobTags": [
         "IB",
+        "Full-Time",
         "source:workday"
       ],
-      "confidence": 0.99,
+      "confidence": 1.0,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-68558a03",
+      "title": "Investment Banking and Capital Markets–Banker–Fintech Associate",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77198",
+      "description": "",
+      "postingDate": "2026-12-14T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 1.0,
       "score": 96,
       "companyDetails": {
         "website": null,
@@ -22473,11 +22501,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-6550b382",
+      "jobId": "wsmm-workday-e4054577",
       "title": "CEEMEA (Emerging Markets) Investment Banking Associate",
       "company": "Deutsche Bank",
       "location": "London, United Kingdom",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/London-21-Moorfields/CEEMEA--Emerging-Markets--Investment-Banking-Associate_R0460587",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77160",
       "description": "",
       "postingDate": "2026-12-10T00:00:00Z",
       "deadline": null,
@@ -22487,6 +22515,7 @@
       "category": "Investment Banking",
       "jobTags": [
         "IB",
+        "Full-Time",
         "source:workday"
       ],
       "confidence": 0.99,
@@ -23131,6 +23160,32 @@
       "companyDetails": {
         "website": null,
         "description": "Adams Street Partners (“Adams Street”) is a global private markets investment manager that has nearly $82 billion* in assets under management. The firm is 100% employee-owned, which fosters a positive and unique culture of collaboration, intellectual rigor, integrity, and a commitment to professional development. For the eighth year in a row, Adams Street was named one of Pension & Investments’ Be",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-c5059add",
+      "title": "FIG Debt Capital Markets (DCM) Associate",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74875",
+      "description": "",
+      "postingDate": "2026-11-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -24045,6 +24100,33 @@
       "companyDetails": {
         "website": null,
         "description": "About Jefferies: Jefferies is a leading global, full-service investment banking and capital markets firm that provides advisory, sales and trading, research and wealth and asset management services. With more than 47 offices in 21 countries around the world, we offer insights and expertise to investors, companies and governments. Our talented professionals provide a full range of advisory and unde",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-b55c998e",
+      "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Milano, Italy",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76352",
+      "description": "",
+      "postingDate": "2026-10-26T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Internship",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.98,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -26571,6 +26653,32 @@
       "programType": "insight"
     },
     {
+      "jobId": "wsmm-workday-a68ad632",
+      "title": "Investment Banking intern - YTP program",
+      "company": "Deutsche Bank",
+      "location": "Singapore, Singapore",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75951",
+      "description": "",
+      "postingDate": "2026-09-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Internship",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 95,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-c0fc89e7",
       "title": "Investment Banking Associate: Business Services & Industrials",
       "company": "GLC Advisors",
@@ -28124,11 +28232,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-c8033c99",
+      "jobId": "wsmm-workday-ae17d13b",
       "title": "Investment Associate, Infrastructure Private Equity (m/f/d)",
       "company": "Deutsche Bank",
       "location": "Frankfurt, Germany",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Frankfurt-Weserst-54Mainz-Landst-11-17/Investment-Manager--Infrastructure-Investments--m-f-d-_R0438616-2",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76116",
       "description": "",
       "postingDate": "2026-12-14T00:00:00Z",
       "deadline": null,
@@ -28138,9 +28246,10 @@
       "category": "Private Equity",
       "jobTags": [
         "PE",
+        "Full-Time",
         "source:workday"
       ],
-      "confidence": 0.99,
+      "confidence": 1.0,
       "score": 94,
       "companyDetails": {
         "website": null,
@@ -31532,33 +31641,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-7883b0c4",
-      "title": "Internship - Corporate Advisory Team, Mid-Market M&A (f/m/x)",
-      "company": "Deutsche Bank",
-      "location": "Milan, Italy",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Internship---Corporate-Advisory-Team--Mid-Market-M-A--f-m-x-_R0455356",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Internship",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.98,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-e649b3b7",
       "title": "Global Software / TMT Equity Research Analyst",
       "company": "Strachan Clark",
@@ -32797,6 +32879,32 @@
         "Internship",
         "Start:Winter 2027",
         "source:public_trackers"
+      ],
+      "confidence": 0.95,
+      "score": 93,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-a0aef23f",
+      "title": "Internship Private Equity, Club Deal Team (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Milano, Italy",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/73412",
+      "description": "",
+      "postingDate": "2026-09-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Internship",
+        "source:workday"
       ],
       "confidence": 0.95,
       "score": 93,
@@ -35006,6 +35114,34 @@
       }
     },
     {
+      "jobId": "wsmm-workday-910eb873",
+      "title": "O&A Benelux Coverage Graduate 2027 (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77087",
+      "description": "",
+      "postingDate": "2026-12-08T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-oraclecloud-f28db83b",
       "title": "2027 Quantitative Research – Markets – Summer Internship - Analyst – United States",
       "company": "J.P. Morgan",
@@ -35740,6 +35876,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-d1f7b1e4",
+      "title": "Corporate Banking Analyst",
+      "company": "Deutsche Bank",
+      "location": "Paris, France",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74668",
+      "description": "",
+      "postingDate": "2026-11-09T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-766a2630",
       "title": "2027 Analyst, Investment Team",
       "company": "LLR Partners",
@@ -36230,6 +36392,32 @@
       "companyDetails": {
         "website": null,
         "description": "Caventus, formerly known as Arena Investors, is an institutional alternative asset management firm specialising in private credit, asset-backed lending, structured finance, and opportunistic real estate. Founded in 2015 and headquartered in New York, the firm provides creative financing solutions across global markets on behalf of institutions and high-net-worth investors. It is known for its focu",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-fd1210f5",
+      "title": "Investment Banking Associate (F/M/X)",
+      "company": "Deutsche Bank",
+      "location": "Amsterdam, Netherlands",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75948",
+      "description": "",
+      "postingDate": "2026-10-09T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -39488,32 +39676,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-ee83ca0f",
-      "title": "Internship Private Equity, Club Deal Team (f/m/x)",
-      "company": "Deutsche Bank",
-      "location": "Milan, Italy",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Milano-Via-Turati-25-27/Internship-Private-Equity--Club-Deal--Team--f-m-x-_R0435115",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Internship",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-linkedin_jobs-973ea91a",
       "title": "Investment Analyst, Venture Capital",
       "company": "Corient",
@@ -40890,34 +41052,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-a33c6533",
-      "title": "O&A Benelux Coverage Graduate 2027 (f/m/x)",
-      "company": "Deutsche Bank",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/O-A-Benelux-Coverage-Graduate-2027--f-m-x-_R0453352",
-      "description": "",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Graduate / Analyst Program",
-        "Cycle:2027",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.96,
-      "score": 91,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-public_trackers-422f4abb",
       "title": "Equities Rotational Program, Intern",
       "company": "Cboe",
@@ -42025,6 +42159,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-eb5d7993",
+      "title": "US Aerospace & Defense - Analyst",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/61526",
+      "description": "",
+      "postingDate": "2026-10-06T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.88,
+      "score": 91,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-trackr-75f5947d",
       "title": "Investment Banking, Real Estate, Summer Analyst, 2027",
       "company": "Citi",
@@ -43110,6 +43270,35 @@
       ],
       "confidence": 0.95,
       "score": 91,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-92fc1f4a",
+      "title": "Analyst, Summer 2027 (Internship) - 10 Weeks",
+      "company": "BMO Capital Markets",
+      "location": "2 Locations",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Chicago-IL-USA/Analyst--Summer-2027--Internship----10-Weeks_R260031550",
+      "description": "",
+      "postingDate": "2026-12-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Summer Internship",
+        "Cycle:2027",
+        "Start:Summer 2027",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.58,
+      "score": 90,
       "companyDetails": {
         "website": null,
         "description": null,
@@ -47555,31 +47744,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-b52fb5f2",
-      "title": "Investment Banking Associate (F/M/X)",
-      "company": "Deutsche Bank",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Amsterdam/Investment-Banking-Associate--F-M-X-_R0451211-1",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-34b5ae03",
       "title": "Senior Originator, Lower Middle Market Private Credit",
       "company": "Selby Jennings",
@@ -48171,6 +48335,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.91,
+      "score": 89,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-5ad33a62",
+      "title": "Infrastructure Investment Associate",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/72951",
+      "description": "",
+      "postingDate": "2026-12-07T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.8,
       "score": 89,
       "companyDetails": {
         "website": null,
@@ -51934,6 +52124,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-35d65e78",
+      "title": "Transaction Lead, Transaction Advisory",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75999",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "Other",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.82,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-linkedin_jobs-45551454",
       "title": "Metals and Mining Equity Research Analyst - Long Only",
       "company": "Selby Jennings",
@@ -52308,6 +52524,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-522a3f02",
+      "title": "Trading Quantitative Strategist Senior Analyst",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76976",
+      "description": "",
+      "postingDate": "2026-12-02T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-394d0511",
       "title": "Summer 2028 Financial Analyst (Class of 2029), Real Estate Valuation and Advisory Services - Multiple Locations",
       "company": "Houlihan Lokey",
@@ -52555,6 +52797,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-a455ab92",
+      "title": "Real Estate, Gaming, Lodging and Leisure (REGLL), Investment Banking & Capital Markets (IBCM)",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76860",
+      "description": "",
+      "postingDate": "2026-11-27T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-oraclecloud-64621a59",
       "title": "Investment Banking - London - 2027 ReEntry Program",
       "company": "J.P. Morgan",
@@ -52607,6 +52875,32 @@
       "companyDetails": {
         "website": null,
         "description": "Investment Banking- United States - 2027 ReEntry Program at J.P. Morgan. Location: New York, NY.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-121f8978",
+      "title": "FX Corporate Sales, Analyst/Associate",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76792",
+      "description": "",
+      "postingDate": "2026-11-19T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.95,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -53963,32 +54257,6 @@
         "source:public_trackers"
       ],
       "confidence": 0.85,
-      "score": 88,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-bd69c7e2",
-      "title": "Investment Bank – Local Intern China",
-      "company": "Deutsche Bank",
-      "location": "2 Locations",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Shanghai-Two-IFC/Investment-Bank---Local-Intern-China_R0391022",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Internship",
-        "source:workday"
-      ],
-      "confidence": 0.94,
       "score": 88,
       "companyDetails": {
         "website": null,
@@ -55875,6 +56143,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-2b0d184a",
+      "title": "Research Associate, Semiconductors & Semiconductor Capital Equipment",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76294",
+      "description": "",
+      "postingDate": "2026-10-21T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-adventis-f56ccc45",
       "title": "Internship – Private Wealth Management (Durango, CO Summer 2027)",
       "company": "Baird",
@@ -57066,31 +57360,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-b8d11417",
-      "title": "US Aerospace & Defense - Analyst",
-      "company": "Deutsche Bank",
-      "location": "New York, NY",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/US-Research-Associate--REITs---Associate_R0374644",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-045c84dd",
       "title": "Equity Analyst - Capital Market Strategies",
       "company": "Tikehau Capital",
@@ -57756,6 +58025,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-5fa713ab",
+      "title": "Associate, Trading Quantitative Strategist Senior Analyst",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77230",
+      "description": "",
+      "postingDate": "2026-12-16T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.84,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-6fa63d04",
       "title": "Quantitative Trader",
       "company": "Akuna Capital",
@@ -57917,11 +58212,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-54efc843",
+      "jobId": "wsmm-workday-08d75777",
       "title": "Senior Portfolio Analyst – Listed Infrastructure",
       "company": "Deutsche Bank",
       "location": "Chicago, IL",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Chicago-222-South-Riverside-Plaza/Senior-Portfolio-Analyst---Listed-Infrastructure_R0460959-2",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77117",
       "description": "",
       "postingDate": "2026-12-09T00:00:00Z",
       "deadline": null,
@@ -57931,9 +58226,10 @@
       "category": "Asset Management",
       "jobTags": [
         "AM",
+        "Full-Time",
         "source:workday"
       ],
-      "confidence": 0.87,
+      "confidence": 0.86,
       "score": 86,
       "companyDetails": {
         "website": null,
@@ -58314,6 +58610,32 @@
       "companyDetails": {
         "website": null,
         "description": "TRAINEE: Equity Derivatives Flow Sales Assistant at Societe Generale. Location: Hong Kong, Hong Kong.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-d1356aa2",
+      "title": "Investment Banking & Capital Markets/FIG Professional Practice Programme (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Madrid, Spain",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76402",
+      "description": "",
+      "postingDate": "2026-11-27T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -64029,31 +64351,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-1eb1f5a0",
-      "title": "Research Associate, Semiconductors & Semiconductor Capital Equipment",
-      "company": "Deutsche Bank",
-      "location": "New York, NY",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Research-Associate--Semiconductors---Semiconductor-Capital-Equipment_R0456403",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-greenhouse-217d6303",
       "title": "Investment Research Analyst",
       "company": "Nasdaq",
@@ -65342,6 +65639,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-73595ed8",
+      "title": "CPM Quantitative Trader (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Frankfurt, Germany",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77119",
+      "description": "",
+      "postingDate": "2026-12-09T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.98,
+      "score": 84,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-7a275707",
       "title": "Quantitative Researcher",
       "company": "Jane Street",
@@ -66343,6 +66666,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.78,
+      "score": 84,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-afd771d7",
+      "title": "US High Yield Consumer Analyst",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75111",
+      "description": "",
+      "postingDate": "2026-09-11T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.9,
       "score": 84,
       "companyDetails": {
         "website": null,
@@ -67627,11 +67976,11 @@
       }
     },
     {
-      "jobId": "wsmm-workday-73858b11",
+      "jobId": "wsmm-workday-60c7852b",
       "title": "Energy Trading – Light Ends Trader",
       "company": "Deutsche Bank",
       "location": "London, United Kingdom",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/London-21-Moorfields/Energy-Trading---Light-Ends-Trader_R0461778",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77301",
       "description": "",
       "postingDate": "2026-12-24T00:00:00Z",
       "deadline": null,
@@ -67641,6 +67990,7 @@
       "category": "Sales & Trading",
       "jobTags": [
         "S&T",
+        "Full-Time",
         "source:workday"
       ],
       "confidence": 0.85,
@@ -69329,6 +69679,32 @@
       "companyDetails": {
         "website": null,
         "description": "Volcore is a Manchester-based wholesale electricity trading firm. It combines discretionary trading with proprietary analytical tools. They operate a collaborative model where wholesale electricity traders and technical experts work together to make real-time decisions that support increasing renewable generation and keep the electricity system stable. They are a profitable, ambitious, fast-growin",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-3f89d85b",
+      "title": "EMEA Corporate Access Associate (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Frankfurt, Germany",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76475",
+      "description": "",
+      "postingDate": "2026-11-02T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 83,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -71390,6 +71766,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-1d2da843",
+      "title": "Non-Linear Rates & Structured Notes Strat",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74533",
+      "description": "",
+      "postingDate": "2026-12-04T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.91,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-d91c6efe",
       "title": "Quantitative Researcher | Trading Team",
       "company": "Jump Trading",
@@ -71470,6 +71872,32 @@
       "companyDetails": {
         "website": null,
         "description": "Internship - PWM Investment Solutions (Year-Round)) at Baird. Location: Milwaukee, WI.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-9c239b42",
+      "title": "Energy Trading – US Gas Trader",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76844",
+      "description": "",
+      "postingDate": "2026-11-24T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.98,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -72044,6 +72472,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-ccfd6b2e",
+      "title": "Quantitative Strategist (Rates) – Associate",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76390",
+      "description": "",
+      "postingDate": "2026-10-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.91,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-652187c3",
       "title": "Senior Quantitative Researcher - Delta One",
       "company": "Chicago Trading Company",
@@ -72241,6 +72695,32 @@
         "logo": null
       },
       "programType": "insight"
+    },
+    {
+      "jobId": "wsmm-workday-3a8c3f30",
+      "title": "US Rates Insurance Sales",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75655",
+      "description": "",
+      "postingDate": "2026-10-06T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.97,
+      "score": 82,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
     },
     {
       "jobId": "wsmm-greenhouse-44a3cc19",
@@ -75944,31 +76424,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-5143430a",
-      "title": "Energy Trading – US Gas Trader",
-      "company": "Deutsche Bank",
-      "location": "New York, NY",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/Energy-Trading---US-Gas-Trader_R0449416",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 81,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-public_trackers-9a414626",
       "title": "Analyst Intern - Financial Engineering & Modeling",
       "company": "Deloitte",
@@ -76255,6 +76710,32 @@
       "companyDetails": {
         "website": null,
         "description": "Bending Spoons is a Milan-based technology company focused on developing mobile apps and digital products across health, creativity, and productivity. Founded in 2013, the company has become one of Europe’s top app developers by global downloads. Its portfolio includes widely used apps for photo editing, fitness, document scanning, and AI-enhanced tools. Bending Spoons is known for its high standa",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-da0e0671",
+      "title": "eTrading Product Strategist",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77228",
+      "description": "",
+      "postingDate": "2026-12-16T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.7,
+      "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -76552,6 +77033,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-441db40a",
+      "title": "Fund Finance Specialist, AVP - Private Markets",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75858",
+      "description": "",
+      "postingDate": "2026-11-27T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Credit",
+      "jobTags": [
+        "PC",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.78,
+      "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-trackr-e6788853",
       "title": "2027 Summer Internship",
       "company": "Nationwide",
@@ -76822,6 +77329,32 @@
       "companyDetails": {
         "website": null,
         "description": "Financial Technology Partners is one of the most successful boutique investment banks on Wall Street. Headquartered in San Francisco with additional offices in NYC and London, FT Partners has advised on some of the most meaningful transactions in the high-growth Financial Technology sector in recent years. We offer a full suite of financial and strategic advisory services, including merger and acq",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-46da4b8d",
+      "title": "Quantitative Trader",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76568",
+      "description": "",
+      "postingDate": "2026-11-05T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -77150,6 +77683,32 @@
       "companyDetails": {
         "website": null,
         "description": "Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-f862e692",
+      "title": "Listed Derivatives Execution Solutions – Client Facing Product & Solutions Specialist",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74782",
+      "description": "",
+      "postingDate": "2026-10-13T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -79049,32 +79608,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-e72f3967",
-      "title": "Consultant Value & RIsk Advisory Hotels",
-      "company": "JLL",
-      "location": "Amsterdam, Netherlands",
-      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Amsterdam-NLD/Consultant-Value---RIsk-Advisory-Hotels_REQ555255",
-      "description": "<p><strong>Consultant Value & RIsk Advisory Hotels</strong> at JLL. Location: Amsterdam, Netherlands.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.83,
-      "score": 79,
-      "companyDetails": {
-        "website": null,
-        "description": "Consultant Value & RIsk Advisory Hotels at JLL. Location: Amsterdam, Netherlands.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-linkedin_jobs-ea6a9054",
       "title": "Alternatives Valuation Services - Senior Associate",
       "company": "PwC Luxembourg",
@@ -79524,6 +80057,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-0f1f8cc6",
+      "title": "Trading Specialist (d/m/w)",
+      "company": "Deutsche Bank",
+      "location": "Frankfurt, Germany",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74469",
+      "description": "",
+      "postingDate": "2026-10-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 79,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-1f20fa3d",
       "title": "Associate Investment Engineer - Parametric",
       "company": "Morgan Stanley",
@@ -79628,6 +80187,32 @@
       "companyDetails": {
         "website": null,
         "description": "Prairie Capital Advisors, Inc. is an employee-owned company that offers investment banking, ESOP advisory and valuation services to support the growth and ownership transition strategies of middle-market organizations. Our core values of Integrity , Respect , Teamwork and Passion are the foundation of our business.  As an employee-owned firm, cultural fit is extremely important to us. Many compani",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ae826baf",
+      "title": "Junior Desk Strategist – Agency CMO & MBS Desk",
+      "company": "Deutsche Bank",
+      "location": "New York, NY",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/75391",
+      "description": "",
+      "postingDate": "2026-09-13T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.91,
+      "score": 79,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -80695,6 +81280,33 @@
       }
     },
     {
+      "jobId": "wsmm-workday-cda74d07",
+      "title": "Rates Algo Quant",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76738",
+      "description": "",
+      "postingDate": "2026-11-24T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Full-Time",
+        "source:workday",
+        "2 openings"
+      ],
+      "confidence": 0.9,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-10de9795",
       "title": "Quantitative Researcher - Machine Learning",
       "company": "DRW",
@@ -81059,6 +81671,32 @@
       "companyDetails": {
         "website": null,
         "description": "Corporate Finance. Class of 2029. All Candidates. 2028 Corporate Finance New York Corporate Finance Advisory Summer Analyst",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-5e9c3ed4",
+      "title": "RMS Salesperson DACH (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Frankfurt, Germany",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76353",
+      "description": "",
+      "postingDate": "2026-10-26T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.8,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -84939,33 +85577,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-34ac0869",
-      "title": "Private Banking Graduate Programme 2027 - Investment Manager Track (f/m/x)",
-      "company": "Deutsche Bank",
-      "location": "Brussels, Belgium",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Brussels-Avenue-Marnix-13-15/Private-Banking-Graduate-Programme-2027---Investment-Manager-Track--f-m-x-_R0459482",
-      "description": "",
-      "postingDate": "2026-12-03T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Wealth Management",
-      "jobTags": [
-        "PWM",
-        "Graduate / Analyst Program",
-        "Cycle:2027",
-        "source:workday"
-      ],
-      "confidence": 0.95,
-      "score": 75,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-adventis-4c10ae9c",
       "title": "2027 Summer Analyst, Class of 2028, Wavebreak",
       "company": "General Atlantic",
@@ -85264,31 +85875,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-2e27a531",
-      "title": "US High Yield Consumer Analyst",
-      "company": "Deutsche Bank",
-      "location": "New York, NY",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/New-York-1-Columbus-Circle/US-High-Yield-Consumer-Analyst_R0447164",
-      "description": "",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Other Finance",
-      "jobTags": [
-        "Other",
-        "source:workday"
-      ],
-      "confidence": 0.95,
-      "score": 75,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-linkedin_jobs-cdc194a0",
       "title": "Associate, Integrated Delivery",
       "company": "Hilco Global",
@@ -85307,6 +85893,33 @@
         "source:linkedin_jobs"
       ],
       "confidence": 0.75,
+      "score": 74,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-8875cfba",
+      "title": "Private Banking Graduate Programme 2027 - Investment Manager Track (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Brussels, Belgium",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76992",
+      "description": "",
+      "postingDate": "2026-12-03T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Wealth Management",
+      "jobTags": [
+        "PWM",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.92,
       "score": 74,
       "companyDetails": {
         "website": null,
@@ -86016,24 +86629,25 @@
       }
     },
     {
-      "jobId": "wsmm-workday-59391622",
-      "title": "Portfolio Engineer, AVP",
+      "jobId": "wsmm-workday-fd382010",
+      "title": "Real Estate Valuation",
       "company": "Deutsche Bank",
       "location": "London, United Kingdom",
-      "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/London-45-Cannon-Street/Portfolio-Engineer--AVP_R0458832-1",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77251",
       "description": "",
-      "postingDate": null,
+      "postingDate": "2026-12-18T00:00:00Z",
       "deadline": null,
       "salary": null,
       "jobType": "fullTime",
       "isRemote": false,
-      "category": "Asset Management",
+      "category": "Real Estate",
       "jobTags": [
-        "AM",
+        "RE",
+        "Full-Time",
         "source:workday"
       ],
-      "confidence": 0.86,
-      "score": 74,
+      "confidence": 0.6,
+      "score": 73,
       "companyDetails": {
         "website": null,
         "description": null,
@@ -86064,6 +86678,32 @@
       "companyDetails": {
         "website": null,
         "description": "Full details are on the firm's posting — apply via the link above.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-453c2288",
+      "title": "Capital Markets Analyst - Xtrackers/ ETFs",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/74966",
+      "description": "",
+      "postingDate": "2026-09-15T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.6,
+      "score": 73,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -87379,6 +88019,33 @@
       }
     },
     {
+      "jobId": "wsmm-workday-85d9a309",
+      "title": "Graduate Programme Wealth Management 2027 - Madrid (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Madrid, Spain",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77164",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Wealth Management",
+      "jobTags": [
+        "PWM",
+        "Graduate / Analyst Program",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.77,
+      "score": 70,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-public_trackers-98d14ebf",
       "title": "Investment Services, Intern",
       "company": "Centier Bank",
@@ -87398,6 +88065,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.6,
+      "score": 70,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-8fc648a8",
+      "title": "Portfolio Engineer, AVP",
+      "company": "Deutsche Bank",
+      "location": "London, United Kingdom",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76784",
+      "description": "",
+      "postingDate": "2026-11-19T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Full-Time",
+        "source:workday"
+      ],
+      "confidence": 0.65,
       "score": 70,
       "companyDetails": {
         "website": null,
@@ -88878,6 +89571,32 @@
       "companyDetails": {
         "website": null,
         "description": "Adams Street Partners (“Adams Street”) is a global private markets investment manager that has nearly $82 billion* in assets under management. The firm is 100% employee-owned, which fosters a positive and unique culture of collaboration, intellectual rigor, integrity, and a commitment to professional development. For the eighth year in a row, Adams Street was named one of Pension & Investments’ Be",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ab61fe57",
+      "title": "Swiss Graduate Programme 2027_Private Bank (BLIS)",
+      "company": "Deutsche Bank",
+      "location": "Zurich, Switzerland",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/76308",
+      "description": "",
+      "postingDate": "2026-10-22T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Wealth Management",
+      "jobTags": [
+        "PWM",
+        "Graduate / Analyst Program",
+        "source:workday"
+      ],
+      "confidence": 0.75,
+      "score": 66,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
