@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-28T18:32:11Z",
+  "updatedAt": "2026-12-28T21:27:36Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-fb5ebb1f",
@@ -376,6 +376,33 @@
       "companyDetails": {
         "website": null,
         "description": "BMO Capital Markets has opened a Summer 2028 Investment Banking internship application through its Seeds of Fortune pathway.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-afbdc062",
+      "title": "Off-cycle Internship Program 2027 Investment Banking & Capital Markets - Milan (f/m/x)",
+      "company": "Deutsche Bank",
+      "location": "Milano, Italy",
+      "url": "https://careers.db.com/professionals/search-roles/#/professional/job/77304",
+      "description": "",
+      "postingDate": "2026-12-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Off-Cycle Internship",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 100,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -22785,6 +22812,32 @@
       "companyDetails": {
         "website": null,
         "description": "Global Banking & Markets, Investment Banking, Classic, TMT, Associate, London at Goldman Sachs. Location: London, Greater London, England, United Kingdom.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-f126e8cb",
+      "title": "Associate, FIG Investment Banking - New York",
+      "company": "BMO Capital Markets",
+      "location": "New York, NY",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Associate--FIG-Investment-Banking---New-York_R260000550-1",
+      "description": "We are expanding our team: As an Associate in FIG Investment Banking at BMO Capital Markets in New York, you will support client portfolio management and financial analysis, collaborating with deal teams to deliver innovative solutions. Ideal candidates bring significant investment banking experience and strong analytical skills.",
+      "postingDate": "2026-12-08T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Capital Market Sales & Service",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 96,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -87199,6 +87252,32 @@
       "companyDetails": {
         "website": null,
         "description": "Sr. Manager, Asset Management - Renewable Energy Investments (St. Louis or St. Pete) at Raymond James.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-b4e3a105",
+      "title": "U.S. Private Bank - Investment Professional",
+      "company": "J.P. Morgan",
+      "location": "Las Vegas, Nv, US",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819854",
+      "description": "An exciting opportunity to join a dynamic team on the Investor desk supporting the financial advisement of high net worth clients.",
+      "postingDate": "2026-12-28T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Wealth Management",
+      "jobTags": [
+        "PWM",
+        "Client Advisory",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.8,
+      "score": 71,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
