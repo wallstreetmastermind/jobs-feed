@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-29T18:26:51Z",
+  "updatedAt": "2026-12-29T19:25:24Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-4eba98a3",
@@ -57005,6 +57005,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.95,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-da43c6c8",
+      "title": "Global Banking & Markets - Public - Power Trading - Analyst - Houston",
+      "company": "Goldman Sachs",
+      "location": "Houston, TX",
+      "url": "https://higher.gs.com/roles/188452",
+      "description": "Global Banking & Markets\nTrading",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Global Banking & Markets",
+        "source:goldman"
+      ],
+      "confidence": 0.99,
       "score": 87,
       "companyDetails": {
         "website": null,
