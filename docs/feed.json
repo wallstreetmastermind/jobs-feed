@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-28T22:23:08Z",
+  "updatedAt": "2026-12-29T00:25:43Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-fb5ebb1f",
@@ -39592,6 +39592,31 @@
         "source:searchfunder"
       ],
       "confidence": 1.0,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-8300e73b",
+      "title": "Analyst - Strategic Advisory (Structured Products)",
+      "company": "PJT Partners",
+      "location": "New York, NY",
+      "url": "https://pjtpartners.wd1.myworkdayjobs.com/Careers/job/New-York/Analyst---Strategic-Advisory--Structured-Products-_R0003637",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.98,
       "score": 92,
       "companyDetails": {
         "website": null,
