@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-29T04:26:32Z",
+  "updatedAt": "2026-12-29T06:29:30Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-fb5ebb1f",
@@ -657,35 +657,6 @@
       "companyDetails": {
         "website": null,
         "description": "Banking - Investment Banking, Summer Analyst, San Francisco Technology - US, 2028 at Citi. Location: San Francisco, CA.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-8c33a3f4",
-      "title": "Banking - Investment Banking, Summer Analyst, San Francisco Healthcare - US, 2028",
-      "company": "Citi",
-      "location": "San Francisco, CA",
-      "url": "https://jobs.citi.com/job/san-francisco/banking-investment-banking-summer-analyst-san-francisco-healthcare-us-2028/287/104034765344",
-      "description": "<p><strong>Banking - Investment Banking, Summer Analyst, San Francisco Healthcare - US, 2028</strong> at Citi. Location: San Francisco, CA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-23T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Summer Internship",
-        "Cycle:2028",
-        "Start:Summer 2028",
-        "source:workday",
-        "4 openings"
-      ],
-      "confidence": 1.0,
-      "score": 100,
-      "companyDetails": {
-        "website": null,
-        "description": "Banking - Investment Banking, Summer Analyst, San Francisco Healthcare - US, 2028 at Citi. Location: San Francisco, CA.",
         "logo": null
       }
     },
@@ -38536,32 +38507,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-a7b5b0c8",
-      "title": "Investment Banking Sr Analyst - Financial Institutions",
-      "company": "Citi",
-      "location": "New York, NY",
-      "url": "https://jobs.citi.com/job/new-york/investment-banking-sr-analyst-financial-institutions/287/99221503584",
-      "description": "<p><strong>Investment Banking Sr Analyst - Financial Institutions</strong> at Citi. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Sr Analyst - Financial Institutions at Citi. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-051fdcfc",
       "title": "Experienced Analyst – Structured Products Origination",
       "company": "Guggenheim Partners",
@@ -75981,6 +75926,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-f09a43aa",
+      "title": "Rates Vol Desk Quantitative Analyst",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/rates-vol-desk-quantitative-analyst/287/105179539120",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "source:workday"
+      ],
+      "confidence": 0.88,
+      "score": 81,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-public_trackers-9a414626",
       "title": "Analyst Intern - Financial Engineering & Modeling",
       "company": "Deloitte",
@@ -80097,6 +80067,31 @@
         "source:public_trackers"
       ],
       "confidence": 0.85,
+      "score": 79,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-1f12dcca",
+      "title": "Rates Salesperson",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/rates-salesperson/287/105179572016",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.92,
       "score": 79,
       "companyDetails": {
         "website": null,
