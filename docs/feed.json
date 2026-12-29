@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-29T06:29:30Z",
+  "updatedAt": "2026-12-29T08:25:35Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-fb5ebb1f",
@@ -78918,6 +78918,32 @@
       ],
       "confidence": 0.9,
       "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-2764bc9f",
+      "title": "International Private Bank, Investor Analyst for China Market, based in Singapore",
+      "company": "J.P. Morgan",
+      "location": "Singapore, Singapore",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820259",
+      "description": "Launch your career through our Advisor Training Program, building lasting client relationships and delivering tailored wealth solutions.",
+      "postingDate": "2026-12-29T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Wealth Management",
+      "jobTags": [
+        "PWM",
+        "Analysts",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.8,
+      "score": 79,
       "companyDetails": {
         "website": null,
         "description": null,
