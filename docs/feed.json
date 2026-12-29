@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-29T03:21:30Z",
+  "updatedAt": "2026-12-29T04:26:32Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-fb5ebb1f",
@@ -31669,6 +31669,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-4c866678",
+      "title": "Equity Research Analyst/ Associate - Medical Technology & Devices",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Equity-Research-Analyst--Associate---Medical-Technology---Devices_26045998",
+      "description": "",
+      "postingDate": "2026-12-29T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 93,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-linkedin_jobs-60d8ea3d",
       "title": "Equity research analyst - Financials...",
       "company": "Xtalks",
@@ -33573,6 +33598,31 @@
       ],
       "confidence": 0.95,
       "score": 93,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-636bcd9f",
+      "title": "Associate: Global Research, Commodity Analyst",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Associate--Global-Research--Commodity-Analyst_26032946",
+      "description": "",
+      "postingDate": "2026-12-29T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.94,
+      "score": 92,
       "companyDetails": {
         "website": null,
         "description": null,
@@ -56945,32 +56995,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-6965b807",
-      "title": "Analyst/ Associate: Equity Research, Gaming & Lodging",
-      "company": "Bank of America",
-      "location": "New York, NY",
-      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Analyst--Associate--Equity-Research--Gaming---Lodging_26033603",
-      "description": "<p><strong>Analyst/ Associate: Equity Research, Gaming & Lodging</strong> at Bank of America. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Analyst/ Associate: Equity Research, Gaming & Lodging at Bank of America. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-5d2124b8",
       "title": "Associate, Primary",
       "company": "HarbourVest",
@@ -70117,6 +70141,31 @@
       ],
       "confidence": 0.95,
       "score": 83,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-ae887951",
+      "title": "Associate - Quant",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Associate---Quant_26047291",
+      "description": "",
+      "postingDate": "2026-12-29T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "source:workday"
+      ],
+      "confidence": 0.75,
+      "score": 82,
       "companyDetails": {
         "website": null,
         "description": null,
