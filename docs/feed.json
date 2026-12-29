@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-29T00:25:43Z",
+  "updatedAt": "2026-12-29T03:21:30Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-fb5ebb1f",
@@ -32469,33 +32469,6 @@
       "companyDetails": {
         "website": null,
         "description": "First Analysis is a leading venture capital and growth equity firm, specialising in enterprise software, healthcare technology, and environmental technology. Founded in 1981 and based in Chicago, the firm invests growth-stage capital on behalf of institutional investors and family offices. First Analysis is known for its deep domain expertise, extensive industry research, and disciplined investmen",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-a4406a5c",
-      "title": "Equity Research - Industrials – Analyst",
-      "company": "J.P. Morgan",
-      "location": "Central and Western, Hong Kong Island, Hong Kong",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792871",
-      "description": "Join the JP Morgan Equity Research team in Hong Kong, specializing in fundamental equity research",
-      "postingDate": "2026-12-02T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Analysts",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 1.0,
-      "score": 93,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
