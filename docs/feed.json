@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-30T21:25:34Z",
+  "updatedAt": "2026-12-30T23:19:22Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -14003,6 +14003,32 @@
         "2 openings"
       ],
       "confidence": 1.0,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-oraclecloud-a44eeae0",
+      "title": "Investment Banking - Capital Markets - Junior Analyst",
+      "company": "J.P. Morgan",
+      "location": "New York, NY",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820542",
+      "description": "We are looking for a dynamic Junior Analyst to join our Capital Markets Advisory team. ",
+      "postingDate": "2026-12-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Analysts",
+        "source:oraclecloud"
+      ],
+      "confidence": 0.99,
       "score": 98,
       "companyDetails": {
         "website": null,
@@ -35964,33 +35990,6 @@
       "companyDetails": {
         "website": null,
         "description": "Our Analyst team plays a vital role in supporting the trading desk’s decision-making. We are seeking a Commodities Analyst who will bridge the gap between market intelligence and trading. Working closely with traders, quantitative researchers, and technologists, the analyst will deliver real-time insights and conduct in-depth fundamental analysis to inform trading strategies.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-greenhouse-ab643bd4",
-      "title": "Equity Analyst",
-      "company": "IMC Trading",
-      "location": "Sydney, Australia",
-      "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4986176101",
-      "description": "<p>Our Analyst team is integral in helping the trading team make decisions, the team sits on the trading floor and helps the trading team make fast, well informed decisions. The team is passionate about stocks, stock indices, and the options trading environment, and thrive on the process of researching and predicting how equities and derivatives will react in certain scenarios and regimes. When news breaks, a stock gaps or volatility spikes, you'll be the one the desk turns to for the \"why\" and the \"what next\".</p>\n<p>We're seeking an Equity Analyst with a trader's instincts to join the team, preferably with experience covering Hong Kong and China equities. Your input will directly shape the positions we put on and how we manage risk around market events, often within minutes rather than weeks.</p>\n<p>Your Core Responsibilities:</p>\n<ul>\n<li>Share responsibility for covering a universe of around 100 large- and mid-cap stocks listed in Hong Kong.</li>\n<li>Monitor news flow across your coverage in real time: corporate, industry, regulatory, policy and macro developments. Quickly assess what matters, what's priced in and how the market is likely to react.</li>\n<li>Identify what's driving price and volatility moves, whether that's earnings, flows, policy headlines, positioning or sentiment. Explain it clearly to the trading desk.</li>\n<li>Generate short-term trading ideas based on expected volatility and direction, and work closely with the options traders to execute them.</li>\n<li>Anticipate, monitor and evaluate upcoming catalysts, including earnings, dividends, corporate actions, index events and special situations. Help the desk prepare for them before they happen.</li>\n<li>Build and maintain a working knowledge of your stocks and their peers, so you can form a view quickly when events hit.</li>\n</ul>\n<p>Your Skills and Experience:</p>\n<ul>\n<li>5+ years of experience as an Equity Analyst in sell-side or buy-side equity research.</li>\n<li>A strong sense of urgency and the ability to form clear, actionable views quickly, often with incomplete information.</li>\n<li>A demonstrated passion for markets and an instinct for what's moving them day to day.</li>\n<li>Comfort in a fast-moving, high-pressure, competitive trading environment.</li>\n<li>Able to combine quantitative data with qualitative insight to reach a conclusion fast.</li>\n<li>Fluent in English, written and spoken. Mandarin fluency is a plus.</li>\n<li>Derivatives and/or structured products experience is advantageous.</li>\n<li>Tertiary qualified. CFA is a plus.</li>\n<li>Bloomberg and Python experience preferred.</li>\n</ul><div><p><strong>About Us</strong></p>\n<p><em>IMC is a research-driven trading firm where quantitative modeling, machine learning, and engineering shape how modern markets are traded. A stabilizing force in markets since 1989, we provide liquidity across trading venues, delivering the best outcome in value and risk management to investors. Using our own technology and capital, we build proprietary systems and algorithms that operate across global markets. Our researchers, traders, and engineers work as a collective, combining rapid experimentation, advanced infrastructure, and real-time feedback to turn insight into execution and execution into advantage.</em></p>\n</div>",
-      "postingDate": "2026-12-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Trading Services ",
-        "Full-Time",
-        "source:greenhouse"
-      ],
-      "confidence": 0.96,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Our Analyst team is integral in helping the trading team make decisions, the team sits on the trading floor and helps the trading team make fast, well informed decisions. The team is passionate about stocks, stock indices, and the options trading environment, and thrive on the process of researching and predicting how equities and derivatives will react in certain scenarios and regimes. When news ",
         "logo": null
       }
     },
