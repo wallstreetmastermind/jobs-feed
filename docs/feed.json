@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-30T05:23:31Z",
+  "updatedAt": "2026-12-30T06:28:08Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-4eba98a3",
@@ -47395,6 +47395,31 @@
         "source:public_trackers"
       ],
       "confidence": 0.9,
+      "score": 90,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-17afe48d",
+      "title": "Investment Banking Associate",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/investment-banking-associate/287/105220705472",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.99,
       "score": 90,
       "companyDetails": {
         "website": null,
