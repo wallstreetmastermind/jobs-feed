@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-30T06:28:08Z",
+  "updatedAt": "2026-12-30T09:26:16Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-4eba98a3",
@@ -80406,6 +80406,31 @@
         "source:workday"
       ],
       "confidence": 0.78,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-251b8e34",
+      "title": "Consultant, Capital Markets",
+      "company": "JLL",
+      "location": "Rome, Italy",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/ROME-ITA/Consultant--Capital-Markets_REQ549325",
+      "description": "",
+      "postingDate": "2026-12-14T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.82,
       "score": 78,
       "companyDetails": {
         "website": null,
