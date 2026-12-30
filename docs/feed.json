@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-30T20:23:56Z",
+  "updatedAt": "2026-12-30T21:25:34Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -51763,6 +51763,58 @@
       }
     },
     {
+      "jobId": "wsmm-workday-f0e53007",
+      "title": "Senior Credit Analyst",
+      "company": "BMO Capital Markets",
+      "location": "Toronto, ON M8X 1C4, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Credit-Analyst_R260034801",
+      "description": "Become part of our team as a Senior Credit Analyst, supporting the Active Fixed Income team in managing and evaluating $45 billion in fixed income assets. Conduct in-depth research, provide credit and industry recommendations, and collaborate with portfolio managers. Ideal for candidates with strong credit analysis expertise and experience in financial modeling.",
+      "postingDate": "2026-12-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Customer Solutions",
+        "source:workday"
+      ],
+      "confidence": 0.97,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-b2086dfd",
+      "title": "Senior Financials Credit Analyst",
+      "company": "BMO Capital Markets",
+      "location": "Toronto, ON M8X 1C4, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Financials-Credit-Analyst_R260034794",
+      "description": "Join us as a Senior Financials Credit Analyst, supporting the Active Fixed Income team in managing $45 billion in assets. Conduct in-depth research, provide credit and industry recommendations, and collaborate with portfolio managers. Ideal for candidates with strong credit analysis expertise and experience in financial modeling.",
+      "postingDate": "2026-12-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Customer Solutions",
+        "source:workday"
+      ],
+      "confidence": 0.98,
+      "score": 88,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-efinancialcareers-1e2fe52d",
       "title": "Investment Associate (Private Equity/Venture Capital Experience Preferred)",
       "company": "GratiCore",
@@ -55927,34 +55979,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-greenhouse-0511cc61",
-      "title": "Quantitative Researcher - Delta One",
-      "company": "DRW",
-      "location": "Chicago, IL",
-      "url": "https://job-boards.greenhouse.io/drweng/jobs/8258225",
-      "description": "<p><strong>DRW</strong> is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own risk.</p>\n<p>Headquartered in Chicago with offices throughout the U.S., Canada, Europe, and Asia, we trade a variety of asset classes including Fixed Income, ETFs, Equities, FX, Commodities and Energy across all major global markets. We have also leveraged our expertise and technology to expand into three non-traditional strategies: real estate, venture capital and cryptoassets.</p>\n<p>We operate with respect, curiosity and open minds. The people who thrive here share our belief that it’s not just what we do that matters–it's how we do it. <strong>DRW</strong> is a place of high expectations, integrity, innovation and a willingness to challenge consensus.</p>\n<p><span>Senior Quantitative Researcher – Delta One </span></p>\n<p>DRW is seeking a Senior Quantitative Researcher (Delta One) to join the FICC options trading business. This individual will serve as an embedded quantitative research lead within an established discretionary and systematic options platform, with a mandate to research, develop, and validate futures-driven systematic strategies that complement and enhance the broader FICC options franchise.</p>\n<p>This role focuses on delta-one strategy research, quantitative signal generation, systematic futures execution research, and portfolio hedging across global futures markets. The individual will partner closely with options traders and developers to translate research into production strategies and integrate futures-based signals, directional overlays, and risk-efficient hedging frameworks into the broader derivatives platform.</p>\n<p>This position is suited for someone with deep quantitative expertise, a demonstrated record of research contributing to trading performance, and experience developing scalable systematic models within derivatives markets.</p>\n<p><span>Key Responsibilities</span></p>\n<ul>\n<li><span>Research, develop, and validate systematic</span><span>delta-one futures strategies</span><span> across global markets, including rates, FX, commodities, and equities.</span></li>\n<li><span>Build and refine </span><span>quantitative signal generation frameworks</span><span> to support both standalone futures strategies and options portfolios.</span></li>\n<li><span>Develop and evaluate </span><span>futures-based hedging methodologies</span><span> to improve portfolio risk management across the FICC options business.</span></li>\n<li><span>Research</span><span>directional options overlays</span><span> grounded in quantitative futures signals, partnering with traders on implementation and evaluation.</span></li>\n<li><span>Model and analyze strategy and portfolio risks, including exposure, volatility, liquidity, and cross-asset correlations.</span></li>\n<li><span>Partner closely with traders, developers, and trading infrastructure teams to productionize research, establish model monitoring, and improve execution.</span></li>\n<li><span>Conduct rigorous research, backtesting, out-of-sample validation, and performance attribution, incorporating realistic transaction costs and execution constraints.</span></li>\n<li><span>Analyze live strategy performance to identify model weaknesses, changing market conditions, and opportunities for improvement.</span></li>\n<li><span>Continuously refine models to improve signal quality, robustness, scalability, and capital efficiency.</span></li>\n<li><span>Develop quantitative frameworks to inform portfolio construction, capital allocation, and risk budgeting within the FICC platform.</span></li>\n</ul>\n<p><span>Qualifications</span></p>\n<ul>\n<li><span>2+ years of experience in quantitative research supporting systematic trading, preferably in futures and listed derivatives.</span></li>\n<li><span>Proven track record of developing quantitative signals or models that have been deployed in production and contributed to trading performance.</span></li>\n<li><span>Strong understanding of derivatives pricing, volatility dynamics, and risk modeling.</span></li>\n<li><span>Deep experience in signal research, statistical modeling, and alpha generation.</span></li>\n<li><span>Expertise in research design, backtesting, and model validation, including addressing overfitting, data leakage, and implementation costs.</span></li>\n<li><span>Fluency in Python and experience working with large-scale financial datasets.</span></li>\n<li><span>Strong knowledge of market microstructure and execution modeling.</span></li>\n<li><span>Ability to independently lead research projects while collaborating effectively with traders and developers.</span></li>\n</ul>\n<p><span>Preferred Background</span></p>\n<ul>\n<li><span>Experience researching strategies across global futures markets, including equities, rates, commodities, and FX.</span></li>\n<li><span>Experience integrating options strategies within systematic futures frameworks.</span></li>\n<li><span>Familiarity with portfolio construction, capital allocation, and risk budgeting models.</span></li>\n<li><span>Experience working within or alongside an options trading desk.</span></li>\n<li><span>Experience supporting the full research lifecycle, from hypothesis development and empirical testing through production implementation and ongoing evaluation.</span></li>\n<li><span>Advanced degree in Mathematics, Statistics, Physics, Engineering, Computer Science, or a related field</span></li>\n</ul>\n<p>The annual base salary range for this position is $150,000 to $250,000 depending on the candidate’s experience, qualifications, and relevant skill set. The position is also eligible for an annual discretionary bonus. In addition, DRW offers a comprehensive suite of employee benefits including group medical, pharmacy, dental and vision insurance, 401k (with discretionary employer match), short and long-term disability, life and AD&amp;D insurance, health savings accounts, and flexible spending accounts.</p>\n<p><strong>For more information about DRW's processing activities and our use of job applicants' data, please view our Privacy Notice at <a href=\"https://drw.com/privacy-notice\">https://drw.com/privacy-notice</a>.</strong></p>\n<p><strong> California residents, please review the California Privacy Notice for information about certain legal rights at <a href=\"https://drw.com/california-privacy-notice\">https://drw.com/california-privacy-notice</a>.</strong></p>\n<p><strong>#LI-JW1</strong></p>",
-      "postingDate": "2026-12-04T00:00:00Z",
-      "deadline": null,
-      "salary": "$150,000 - $250,000",
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "FICC Options Research",
-        "Full-Time",
-        "source:greenhouse",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world. We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own risk.",
         "logo": null
       }
     },
