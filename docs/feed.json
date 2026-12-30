@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-30T04:26:10Z",
+  "updatedAt": "2026-12-30T05:23:31Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-4eba98a3",
@@ -13541,6 +13541,31 @@
       ],
       "confidence": 1.0,
       "score": 99,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-0404e022",
+      "title": "Investment Banking Analyst | Industrials",
+      "company": "Houlihan Lokey",
+      "location": "New York, NY",
+      "url": "https://hl.wd1.myworkdayjobs.com/Lateral/job/New-York-NY-USA/Investment-Banking-Analyst---Industrials_R3874",
+      "description": "",
+      "postingDate": "2026-12-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 98,
       "companyDetails": {
         "website": null,
         "description": null,
