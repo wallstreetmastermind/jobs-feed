@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-31T17:22:01Z",
+  "updatedAt": "2026-12-31T21:23:54Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-65146be1",
@@ -56844,6 +56844,32 @@
         "logo": null
       },
       "programType": "insight"
+    },
+    {
+      "jobId": "wsmm-workday-35cf607a",
+      "title": "Senior Analyst, Fund Research & Investment Solutions",
+      "company": "BMO Capital Markets",
+      "location": "Toronto, ON M8X 1C4, Canada",
+      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Senior-Analyst--Fund-Research---Investment-Solutions_R260035016",
+      "description": "Take on the role of Senior Analyst, Fund Research & Investment Solutions to oversee and analyze investment offerings for Segregated Funds and Universal Life. Drive investment shelf strategy, collaborate with internal and external partners, and provide insights to support advisor and client needs. Ideal for candidates with significant experience in investment research and strong analytical skills.",
+      "postingDate": "2026-12-31T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Customer Solutions",
+        "source:workday"
+      ],
+      "confidence": 0.84,
+      "score": 85,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
     },
     {
       "jobId": "wsmm-efinancialcareers-3e479fe8",
