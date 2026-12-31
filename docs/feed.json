@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-31T06:25:35Z",
+  "updatedAt": "2026-12-31T09:24:24Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -16167,33 +16167,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-5f3a1b3e",
-      "title": "Analyst, Industrials - Investment Banking",
-      "company": "BMO Capital Markets",
-      "location": "Chicago, IL; New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Analyst--Industrials---Investment-Banking_R260020148",
-      "description": "We are looking for an Investment Banking Analyst to join our team at BMO Capital Markets. This role involves providing analytical support, developing financial models, and collaborating with stakeholders to deliver exceptional client experiences. If you have a strong background in finance and investment banking, we want to hear from you!",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 98,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-91458b51",
       "title": "2028 Summer Financial Analyst – Secondaries & Directs Advisory Groups (Class of 2029) - West Palm Beach",
       "company": "Houlihan Lokey",
@@ -23667,32 +23640,6 @@
       "companyDetails": {
         "website": null,
         "description": "Global Banking & Markets, Investment Banking, Classic, TMT, Associate, London at Goldman Sachs. Location: London, Greater London, England, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-f126e8cb",
-      "title": "Associate, FIG Investment Banking - New York",
-      "company": "BMO Capital Markets",
-      "location": "New York, NY",
-      "url": "https://bmo.wd3.myworkdayjobs.com/External/job/New-York-NY-USA/Associate--FIG-Investment-Banking---New-York_R260000550-1",
-      "description": "We are expanding our team: As an Associate in FIG Investment Banking at BMO Capital Markets in New York, you will support client portfolio management and financial analysis, collaborating with deal teams to deliver innovative solutions. Ideal candidates bring significant investment banking experience and strong analytical skills.",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Capital Market Sales & Service",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
@@ -75938,6 +75885,31 @@
       ],
       "confidence": 1.0,
       "score": 81,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-bb67994c",
+      "title": "Stagiaire Analyste en Transactions, Hotels & Hospitality H/F",
+      "company": "JLL",
+      "location": "Paris, France",
+      "url": "https://jll.wd1.myworkdayjobs.com/jllcareers/job/Paris-FRA/Stagiaire-Analyste-en-Transactions--Hotels---Hospitality-H-F_REQ543970",
+      "description": "",
+      "postingDate": "2026-12-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "source:workday"
+      ],
+      "confidence": 0.88,
+      "score": 80,
       "companyDetails": {
         "website": null,
         "description": null,
