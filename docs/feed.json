@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-31T05:21:59Z",
+  "updatedAt": "2026-12-31T06:25:35Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -57665,6 +57665,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-5c188aff",
+      "title": "Equity Research Analyst, Mid-Cap Multi-Industry",
+      "company": "Citi",
+      "location": "New York, NY",
+      "url": "https://jobs.citi.com/job/new-york/equity-research-analyst-mid-cap-multi-industry/287/105258073072",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-58825229",
       "title": "Junior Quantitative Researcher",
       "company": "Akuna Capital",
@@ -78757,6 +78782,31 @@
         "source:public_trackers"
       ],
       "confidence": 0.9,
+      "score": 80,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-744d1335",
+      "title": "Municipal Bond Trader",
+      "company": "Northern Trust",
+      "location": "Chicago, IL",
+      "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Chicago-IL/Municipal-Bond-Trader_R146981",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.97,
       "score": 80,
       "companyDetails": {
         "website": null,
