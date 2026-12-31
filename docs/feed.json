@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-30T23:19:22Z",
+  "updatedAt": "2026-12-31T01:28:35Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -25552,35 +25552,6 @@
       }
     },
     {
-      "jobId": "wsmm-goldman-09abd181",
-      "title": "2027 | APEJ | Singapore | Asset Management, Alternatives / Private Investing | Summer Associate",
-      "company": "Goldman Sachs",
-      "location": "Singapore, Singapore",
-      "url": "https://higher.gs.com/roles/182745",
-      "description": "<p><strong>2027 | APEJ | Singapore | Asset Management, Alternatives / Private Investing | Summer Associate</strong> at Goldman Sachs. Location: Singapore, Singapore.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Asset & Wealth Management",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:goldman"
-      ],
-      "confidence": 0.98,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "2027 | APEJ | Singapore | Asset Management, Alternatives / Private Investing | Summer Associate at Goldman Sachs. Location: Singapore, Singapore.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-public_trackers-c2927783",
       "title": "2027 Summer Associate (Intern) - Corporate Finance - Healthcare Transaction Advisory",
       "company": "BRG",
@@ -28120,6 +28091,33 @@
         "PE",
         "Full-Time",
         "source:linkedin_jobs"
+      ],
+      "confidence": 0.98,
+      "score": 94,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-8f0bc978",
+      "title": "Private Equity Associate",
+      "company": "PNC",
+      "location": "Pittsburgh, PA",
+      "url": "https://pnc.wd5.myworkdayjobs.com/External/job/PA---Pittsburgh/Private-Equity-Associate_R244987-1",
+      "description": "We are recruiting a Private Equity Associate to perform analytical and operational activities related to proposed deals and existing investments. Key responsibilities include conducting in-depth financial analyses and supporting investment transactions. Ideal candidates will have relevant industry experience and strong analytical skills.",
+      "postingDate": "2026-12-30T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Asset & Liability Management & Capital Markets",
+        "Full-Time",
+        "source:workday"
       ],
       "confidence": 0.98,
       "score": 94,
@@ -32224,34 +32222,6 @@
       }
     },
     {
-      "jobId": "wsmm-goldman-4052e480",
-      "title": "2027 | EMEA | Milan | Investment Banking, Classic | Seasonal/Off Cycle Internship",
-      "company": "Goldman Sachs",
-      "location": "Milan, Lombardia, Italy",
-      "url": "https://higher.gs.com/roles/170835",
-      "description": "<p><strong>2027 | EMEA | Milan | Investment Banking, Classic | Seasonal/Off Cycle Internship</strong> at Goldman Sachs. Location: Milan, Lombardia, Italy.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Global Banking & Markets",
-        "Off-Cycle Internship",
-        "Cycle:2027",
-        "source:goldman"
-      ],
-      "confidence": 0.99,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": "2027 | EMEA | Milan | Investment Banking, Classic | Seasonal/Off Cycle Internship at Goldman Sachs. Location: Milan, Lombardia, Italy.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-goldman-f86b757b",
       "title": "2027 | EMEA | Paris | Investment Banking, Classic, Consumer Retail Group | Seasonal/Off Cycle Internship",
       "company": "Goldman Sachs",
@@ -34349,36 +34319,6 @@
       "companyDetails": {
         "website": null,
         "description": "What is the Position? Evercore seeks to hire an Associate for its Technology group located in New York, NY. Primary Responsibilities: Evercore’s differentiated approach to advisory provides Associates with the ability to work closely with senior bankers on industry-transforming, multi-billion-dollar transactions around the world. The small transaction team structure creates a strong platform for A",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-goldman-5714c8c7",
-      "title": "2027 | Americas | New York City Area | FICC and Equities, Sales and Trading | Summer Analyst",
-      "company": "Goldman Sachs",
-      "location": "New York, NY",
-      "url": "https://higher.gs.com/roles/155539",
-      "description": "<p><strong>2027 | Americas | New York City Area | FICC and Equities, Sales and Trading | Summer Analyst</strong> at Goldman Sachs. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Global Banking & Markets",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:goldman",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 93,
-      "companyDetails": {
-        "website": null,
-        "description": "2027 | Americas | New York City Area | FICC and Equities, Sales and Trading | Summer Analyst at Goldman Sachs. Location: New York, NY.",
         "logo": null
       }
     },
@@ -54296,35 +54236,6 @@
       "companyDetails": {
         "website": null,
         "description": "Citadel is a global financial institution operating one of the world’s largest and most successful hedge funds, alongside a leading market-making business through Citadel Securities. Founded in 1990 by Kenneth Griffin and headquartered in Miami, the firm manages capital across equities, credit, commodities, and global macro strategies. Citadel is known for its research-intensive, data-driven appro",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-goldman-97362800",
-      "title": "2027 | Americas | West Palm Beach | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst",
-      "company": "Goldman Sachs",
-      "location": "West Palm Beach, FL",
-      "url": "https://higher.gs.com/roles/181628",
-      "description": "<p><strong>2027 | Americas | West Palm Beach | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst</strong> at Goldman Sachs. Location: West Palm Beach, FL.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Engineering Division",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:goldman"
-      ],
-      "confidence": 0.91,
-      "score": 88,
-      "companyDetails": {
-        "website": null,
-        "description": "2027 | Americas | West Palm Beach | FICC and Equities (Sales and Trading) Quantitative Strats | Summer Analyst at Goldman Sachs. Location: West Palm Beach, FL.",
         "logo": null
       }
     },
