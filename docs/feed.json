@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-31T01:28:35Z",
+  "updatedAt": "2026-12-31T04:25:03Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -36498,33 +36498,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-128fe205",
-      "title": "Research – Analyst/Associate, Equity Strategy (Singapore)",
-      "company": "Morgan Stanley",
-      "location": "Singapore, Singapore",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801658172",
-      "description": "<p><strong>Research – Analyst/Associate, Equity Strategy (Singapore)</strong> at Morgan Stanley. Location: Singapore, Singapore.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-02T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.95,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Research – Analyst/Associate, Equity Strategy (Singapore) at Morgan Stanley. Location: Singapore, Singapore.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-greenhouse-05939907",
       "title": "Capital Markets Intern (Summer 2027)",
       "company": "Robinhood",
@@ -40653,6 +40626,31 @@
       ],
       "confidence": 1.0,
       "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-070425fa",
+      "title": "Analyst/Associate - ABS Research Associate",
+      "company": "Bank of America",
+      "location": "New York, NY",
+      "url": "https://ghr.wd1.myworkdayjobs.com/lateral-us/job/New-York/Analyst-Associate---ABS-Research-Associate_26044974-2",
+      "description": "",
+      "postingDate": "2026-12-31T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.93,
+      "score": 91,
       "companyDetails": {
         "website": null,
         "description": null,
@@ -44911,33 +44909,6 @@
         "logo": null
       },
       "programType": "insight"
-    },
-    {
-      "jobId": "wsmm-workday-560c0c96",
-      "title": "Research Associate - ASEAN",
-      "company": "Morgan Stanley",
-      "location": "Singapore, Singapore",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801829262",
-      "description": "<p><strong>Research Associate - ASEAN</strong> at Morgan Stanley. Location: Singapore, Singapore.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-11T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.96,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Research Associate - ASEAN at Morgan Stanley. Location: Singapore, Singapore.",
-        "logo": null
-      }
     },
     {
       "jobId": "wsmm-oraclecloud-9336a5e2",
