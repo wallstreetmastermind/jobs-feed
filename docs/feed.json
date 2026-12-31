@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-31T09:24:24Z",
+  "updatedAt": "2026-12-31T11:20:25Z",
   "jobs": [
     {
       "jobId": "wsmm-oraclecloud-f8f417f1",
@@ -25466,35 +25466,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-goldman-e5bcaea3",
-      "title": "2027 | APEJ | Hong Kong | Asset Management, Alternatives / Private Investing | Summer Associate",
-      "company": "Goldman Sachs",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://higher.gs.com/roles/182744",
-      "description": "<p><strong>2027 | APEJ | Hong Kong | Asset Management, Alternatives / Private Investing | Summer Associate</strong> at Goldman Sachs. Location: Hong Kong, Hong Kong.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": null,
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Asset & Wealth Management",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:goldman"
-      ],
-      "confidence": 0.98,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "2027 | APEJ | Hong Kong | Asset Management, Alternatives / Private Investing | Summer Associate at Goldman Sachs. Location: Hong Kong, Hong Kong.",
         "logo": null
       }
     },
