@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2027-01-01T04:23:49Z",
+  "updatedAt": "2027-01-01T06:25:10Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-65146be1",
@@ -18690,6 +18690,122 @@
       }
     },
     {
+      "jobId": "wsmm-goldman-7ca676f5",
+      "title": "2028 | APEJ | Sydney | Corporate Advisory, Classic Group | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/190020",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 0.99,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-6c2ea904",
+      "title": "2028 | APEJ | Melbourne | Corporate Advisory  | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Melbourne, VIC, Australia",
+      "url": "https://higher.gs.com/roles/190021",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 0.99,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-6567dc94",
+      "title": "2028 | APEJ | Perth | Corporate Advisory  | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Perth, WA, Australia",
+      "url": "https://higher.gs.com/roles/190028",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 0.99,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-c2b13cda",
+      "title": "2028 | APEJ | Sydney | Corporate Advisory, Capital Solutions Group | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/191760",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 0.98,
+      "score": 98,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-e36182bc",
       "title": "2027 Summer Internship - Fundamental Researcher, Canvas",
       "company": "Point72",
@@ -21408,36 +21524,6 @@
         "source:public_trackers"
       ],
       "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-c985235e",
-      "title": "2027 Latin American Debt Capital Markets Analyst Internship – Emerging Talent Summer Experience Program",
-      "company": "J.P. Morgan",
-      "location": "New York, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811409",
-      "description": "Build your markets experience while helping deliver financing solutions for clients across Latin America and the Caribbean.",
-      "postingDate": "2026-11-24T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Seasonal Employee",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:oraclecloud",
-        "source:public_trackers"
-      ],
-      "confidence": 0.99,
       "score": 96,
       "companyDetails": {
         "website": null,
@@ -31068,6 +31154,35 @@
       }
     },
     {
+      "jobId": "wsmm-goldman-c489a551",
+      "title": "2028 | APEJ | Sydney | Global Investment Research Division, Equity Research | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/189918",
+      "description": "Global Investment Research Division",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "Global Investment Research Division",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 1.0,
+      "score": 93,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-b245fdcd",
       "title": "Index Insights QIS and Derivatives Senior Specialist",
       "company": "Nasdaq",
@@ -36801,6 +36916,116 @@
       }
     },
     {
+      "jobId": "wsmm-goldman-894e4615",
+      "title": "2028 | APEJ | Sydney | Global Advisory & Markets, GBM Public | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/189921",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Global Banking & Markets",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 0.97,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-18776db6",
+      "title": "2028 | APEJ | Sydney | Corporate Advisory, Classic Group | New Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/190025",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Cycle:2028",
+        "source:goldman"
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-86a3cceb",
+      "title": "2028 | APEJ | Melbourne | Corporate Advisory  | New Analyst",
+      "company": "Goldman Sachs",
+      "location": "Melbourne, VIC, Australia",
+      "url": "https://higher.gs.com/roles/190026",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Cycle:2028",
+        "source:goldman"
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-9d7d7cd3",
+      "title": "2028 | APEJ | Sydney | Corporate Advisory, Capital Solutions Group | New Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/191761",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Investment Banking",
+      "jobTags": [
+        "IB",
+        "Global Banking & Markets",
+        "Cycle:2028",
+        "source:goldman"
+      ],
+      "confidence": 0.98,
+      "score": 92,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-successfactors-ff8e46ca",
       "title": "Associate, Equity Derivatives Options Trader",
       "company": "Scotiabank",
@@ -38239,36 +38464,6 @@
       "companyDetails": {
         "website": null,
         "description": "Mansfield Energy is one of North America’s leading fuel supply and logistics companies, specializing in refined petroleum, renewable fuels, and comprehensive energy management. Founded in 1957 and based in Gainesville, Georgia, the company delivers energy products to thousands of commercial, industrial, and government clients across the continent. Mansfield Energy is known for its nationwide distr",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-oraclecloud-cda595f2",
-      "title": "2027 Market Sales Analyst Internship – Emerging Talent Summer Experience Program",
-      "company": "J.P. Morgan",
-      "location": "New York, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811687",
-      "description": "Launch your career in global markets while gaining hands-on experience developing solutions for institutional clients.",
-      "postingDate": "2026-11-24T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "internship",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Seasonal Employee",
-        "Summer Internship",
-        "Cycle:2027",
-        "Start:Summer 2027",
-        "source:oraclecloud",
-        "source:public_trackers"
-      ],
-      "confidence": 0.99,
-      "score": 91,
-      "companyDetails": {
-        "website": null,
-        "description": null,
         "logo": null
       }
     },
@@ -46998,6 +47193,35 @@
       "companyDetails": {
         "website": null,
         "description": "BlackRock is the world’s largest asset manager, overseeing trillions in assets across index funds, ETFs, active strategies, and alternatives. Founded in 1988 and headquartered in New York, the firm serves institutional, corporate, and retail investors worldwide. Its product suite includes iShares, the world’s most widely used ETF platform, and Aladdin, its proprietary risk and portfolio management",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-goldman-e5ba00f6",
+      "title": "2028 | APEJ | Sydney | Asset Management, Alternatives / Private Investing | Summer Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/189534",
+      "description": "Asset & Wealth Management",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "internship",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "Asset & Wealth Management",
+        "Summer Internship",
+        "Cycle:2028",
+        "Start:Summer 2028",
+        "source:goldman"
+      ],
+      "confidence": 0.99,
+      "score": 89,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -56249,6 +56473,33 @@
         "logo": null
       },
       "programType": "insight"
+    },
+    {
+      "jobId": "wsmm-goldman-a83d1caa",
+      "title": "2028 | APEJ | Sydney | Global Advisory & Markets, GBM Public | New Analyst",
+      "company": "Goldman Sachs",
+      "location": "Sydney, NSW, Australia",
+      "url": "https://higher.gs.com/roles/189922",
+      "description": "Global Banking & Markets",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "Global Banking & Markets",
+        "Cycle:2028",
+        "source:goldman"
+      ],
+      "confidence": 0.97,
+      "score": 86,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
     },
     {
       "jobId": "wsmm-workday-35cf607a",
