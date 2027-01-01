@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2026-12-31T23:19:58Z",
+  "updatedAt": "2027-01-01T00:26:17Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-65146be1",
@@ -66042,33 +66042,6 @@
       }
     },
     {
-      "jobId": "wsmm-oraclecloud-727a50f2",
-      "title": "Asset Management - Commercial Real Estate Debt Underwriter",
-      "company": "J.P. Morgan",
-      "location": "New York, NY",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815659",
-      "description": "As an Associate in the Real Estate Americas Debt Investment Team, you will play an integral role in identifying and underwriting prospective lending opportunities across various property types. You will formulate investment strategies and recommendations, review market research, prepare investment committee memos, and participate in investment committee presentations. You will also develop strong relationships with brokers, banks, borrowers, and industry peers.",
-      "postingDate": "2026-12-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Portfolio Management",
-        "Full-Time",
-        "source:oraclecloud"
-      ],
-      "confidence": 0.98,
-      "score": 82,
-      "companyDetails": {
-        "website": null,
-        "description": null,
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-trackr-5a32c981",
       "title": "Investment Banking Summer Analyst, Secondary Advisory",
       "company": "William Blair",
@@ -78056,6 +78029,32 @@
       }
     },
     {
+      "jobId": "wsmm-direct-e14c7672",
+      "title": "Quantitative Trader/Researcher – Systematic Options Trading",
+      "company": "Optiver",
+      "location": "Chicago, IL",
+      "url": "https://www.optiver.com/join-us/jobs/trading/chicago/quantitative-trader-researcher-systematic-options-trading-2/",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Trading",
+        "source:direct"
+      ],
+      "confidence": 0.99,
+      "score": 78,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-b23ad642",
       "title": "Valuations Professional",
       "company": "EQT Partners",
@@ -79432,6 +79431,32 @@
         "source:public_trackers"
       ],
       "confidence": 0.95,
+      "score": 77,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-direct-17440b02",
+      "title": "Quantitative Researcher - SVT",
+      "company": "Optiver",
+      "location": "Chicago, IL",
+      "url": "https://www.optiver.com/join-us/jobs/quantitative-research-and-machine-learning/chicago/quantitative-researcher-svt-2/",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "Quantitative Research And Machine Learning",
+        "source:direct"
+      ],
+      "confidence": 0.96,
       "score": 77,
       "companyDetails": {
         "website": null,
