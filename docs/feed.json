@@ -1,6 +1,6 @@
 {
   "feedId": "wsmm-high-finance",
-  "updatedAt": "2027-01-01T00:26:17Z",
+  "updatedAt": "2027-01-01T04:23:49Z",
   "jobs": [
     {
       "jobId": "wsmm-efinancialcareers-65146be1",
@@ -14582,13 +14582,13 @@
       }
     },
     {
-      "jobId": "wsmm-workday-80cc5d4f",
+      "jobId": "wsmm-workday-e302ce21",
       "title": "Investment Banking Industrials Analyst - New York",
       "company": "Morgan Stanley",
       "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800876518",
-      "description": "<p><strong>Investment Banking Industrials Analyst - New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-21T00:00:00Z",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Investment-Banking-Industrials-Analyst---New-York_JR045881-1",
+      "description": "",
+      "postingDate": "2026-12-22T00:00:00Z",
       "deadline": null,
       "salary": null,
       "jobType": "fullTime",
@@ -14596,15 +14596,13 @@
       "category": "Investment Banking",
       "jobTags": [
         "IB",
-        "Banking",
-        "Full-Time",
         "source:workday"
       ],
       "confidence": 1.0,
       "score": 98,
       "companyDetails": {
         "website": null,
-        "description": "Investment Banking Industrials Analyst - New York at Morgan Stanley. Location: New York, NY.",
+        "description": null,
         "logo": null
       }
     },
@@ -21013,33 +21011,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-b6265bd3",
-      "title": "Investment Banking Division - Media & Communications - Associate",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801638468",
-      "description": "<p><strong>Investment Banking Division - Media & Communications - Associate</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-11T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Division - Media & Communications - Associate at Morgan Stanley. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-6b29af8e",
       "title": "CEE Investment Banking, Senior Analyst/Associate, LDN , Global Advisory (Greek Speaker)",
       "company": "Rothschild & Co",
@@ -21062,33 +21033,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-831398b6",
-      "title": "Investment Banking Division - Consumer Retail Group - Associate",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801834543",
-      "description": "<p><strong>Investment Banking Division - Consumer Retail Group - Associate</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-10T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 96,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Division - Consumer Retail Group - Associate at Morgan Stanley. Location: London, United Kingdom.",
         "logo": null
       }
     },
@@ -25755,6 +25699,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-fa1bca86",
+      "title": "Investment Management – Private Equity Solutions, Analyst/Associate, Hong Kong",
+      "company": "Morgan Stanley",
+      "location": "Hong Kong, Hong Kong",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Hong-Kong-Hong-Kong/Investment-Management---Private-Equity-Solutions--Analyst-Associate--Hong-Kong_JR047946-1",
+      "description": "",
+      "postingDate": "2026-12-19T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "source:workday"
+      ],
+      "confidence": 0.9,
+      "score": 94,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-a27e90eb",
       "title": "2027 Trader Intern (12-week program)",
       "company": "Point72",
@@ -25839,35 +25808,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-f6e3c2e1",
-      "title": "MSIM — Asset-Backed Finance — Investment Analyst/Associate",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549802026146",
-      "description": "<p><strong>MSIM — Asset-Backed Finance — Investment Analyst/Associate</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-18T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Credit",
-      "jobTags": [
-        "PC",
-        "Acquisition",
-        "Full-Time",
-        "source:workday",
-        "Asset management",
-        "source:public_trackers"
-      ],
-      "confidence": 0.98,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": "MSIM — Asset-Backed Finance — Investment Analyst/Associate at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-963857ea",
       "title": "Wholesale Credit Delivery (WCD) Corporate and Leverage Finance Associate",
       "company": "Truist",
@@ -25917,34 +25857,6 @@
       "companyDetails": {
         "website": null,
         "description": "Roth is a relationship-driven investment bank focused on serving growth companies and their investors. In addition to capital markets and M&A advisory services, our full-service platform provides a variety of capital markets solutions, including high impact equity research, macroeconomic perspectives, sales and trading, technical insights, derivatives strategies and corporate access. Headquartered",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-d19bf9fe",
-      "title": "MSIM - Capital Partners - Pre-MBA Acquisitions Associate (2027)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801275072",
-      "description": "<p><strong>MSIM - Capital Partners - Pre-MBA Acquisitions Associate (2027)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-16T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Pre-MBA 1",
-        "Full-Time",
-        "Cycle:2027",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": "MSIM - Capital Partners - Pre-MBA Acquisitions Associate (2027) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -26721,34 +26633,6 @@
       "companyDetails": {
         "website": null,
         "description": "Solutions for Today’s Challenges. Vision for Tomorrow’s Opportunities. Join William Blair, the Premier Global Partnership.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-a539efae",
-      "title": "Investment Banking Financial Institutions Analyst – New York",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801439186",
-      "description": "<p><strong>Investment Banking Financial Institutions Analyst – New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-19T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday",
-        "source:public_trackers"
-      ],
-      "confidence": 1.0,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Financial Institutions Analyst – New York at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -27748,33 +27632,6 @@
       "companyDetails": {
         "website": null,
         "description": "Tudor Investment Corporation, often referred to as Tudor Group, is a US-based hedge fund founded by Paul Tudor Jones. The firm is known for its macro trading strategies, investing across currencies, commodities, interest rates, and equities based on global economic and geopolitical trends. Headquartered in Greenwich, Connecticut, Tudor manages capital for institutional investors and high-net-worth",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-4c0869e6",
-      "title": "Investment Banking Technology Analyst - New York OR Menlo Park",
-      "company": "Morgan Stanley",
-      "location": "New York, NY; Menlo Park, CA",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549799711120",
-      "description": "<p><strong>Investment Banking Technology Analyst - New York OR Menlo Park</strong> at Morgan Stanley. Location: New York, NY; Menlo Park, CA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-22T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 94,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Technology Analyst - New York OR Menlo Park at Morgan Stanley. Location: New York, NY; Menlo Park, CA.",
         "logo": null
       }
     },
@@ -31672,33 +31529,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-c64f72fd",
-      "title": "Fixed Income Division - Municipal Securities - Analyst - Syndicate-Client Financing (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801532662",
-      "description": "<p><strong>Fixed Income Division - Municipal Securities - Analyst - Syndicate-Client Financing (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-22T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Trading",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.96,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Fixed Income Division - Municipal Securities - Analyst - Syndicate-Client Financing (New York) at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-87e320e4",
       "title": "Equity Research Analyst (Software and AI) - Clearbridge",
       "company": "Franklin Templeton",
@@ -32078,33 +31908,6 @@
       "companyDetails": {
         "website": null,
         "description": "A discretionary macro investment team is looking to add a fundamental analyst/strategist in rates and FX, focused primarily on Southeast Asian emerging markets.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-a29bf66d",
-      "title": "Investment Management – Private Equity Solutions, Analyst/Associate, Hong Kong",
-      "company": "Morgan Stanley",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549802008809",
-      "description": "<p><strong>Investment Management – Private Equity Solutions, Analyst/Associate, Hong Kong</strong> at Morgan Stanley. Location: Hong Kong, Hong Kong.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-18T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Management – Private Equity Solutions, Analyst/Associate, Hong Kong at Morgan Stanley. Location: Hong Kong, Hong Kong.",
         "logo": null
       }
     },
@@ -33492,87 +33295,6 @@
       "companyDetails": {
         "website": null,
         "description": "Lincoln International, Inc. (NYSE: LCLN) is a trusted investment banking advisor to business owners and senior executives of leading private equity firms and their portfolio companies and to public and privately held companies. Our services include mergers and acquisitions advisory, private funds and capital markets advisory, and valuations and fairness opinions. The global enterprise is comprised",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-cd38ebe1",
-      "title": "Investment Banking - France FIG - Associate",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800340573",
-      "description": "<p><strong>Investment Banking - France FIG - Associate</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-26T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking - France FIG - Associate at Morgan Stanley. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-5501e5e8",
-      "title": "Investment Banking Power and Energy Associate - New York",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800901502",
-      "description": "<p><strong>Investment Banking Power and Energy Associate - New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-22T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Power and Energy Associate - New York at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-1c8966b8",
-      "title": "Investment Banking M&A Associate – New York",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549795500399",
-      "description": "<p><strong>Investment Banking M&A Associate – New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-22T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 92,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking M&A Associate – New York at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -37467,6 +37189,31 @@
       "programType": "insight"
     },
     {
+      "jobId": "wsmm-workday-dbaadc7d",
+      "title": "Fixed Income Division - Municipal Securities - Analyst - Syndicate-Client Financing (New York)",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Fixed-Income-Division---Municipal-Securities---Analyst-Associate--Syndicate-Client-Financing--New-York-_JR047082",
+      "description": "",
+      "postingDate": "2026-12-23T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.91,
+      "score": 91,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-successfactors-11dadeaa",
       "title": "Equity Research Associate Gold and Precious Metals and Minerals Toronto",
       "company": "Scotiabank",
@@ -38059,6 +37806,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-e3793a75",
+      "title": "Equity Research - Associate, Metals & Mining (New York)",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Research--Institutional-Securities--Associate--Metals---Mining_PT-JR047548-1",
+      "description": "",
+      "postingDate": "2026-12-10T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 91,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-0acbc704",
       "title": "Equity Research Associate – Financial Services Group",
       "company": "Piper Sandler",
@@ -38107,6 +37879,31 @@
       "companyDetails": {
         "website": null,
         "description": "Associate, Equity Derivatives Trading, Equity Derivatives at CLSA. Location: Singapore, Singapore.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-72ff70db",
+      "title": "Equity Research – Associate, Fintech & Payments (New York)",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Equity-Research-Associate---Fintech---Payments_JR037294",
+      "description": "",
+      "postingDate": "2026-12-09T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Equity Research",
+      "jobTags": [
+        "ER",
+        "source:workday"
+      ],
+      "confidence": 0.99,
+      "score": 91,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -38982,33 +38779,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-a3da7fde",
-      "title": "Fixed Income Division - Municipal Securities - Municipal Capital Markets / Municipal Lending - Associate (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801069907",
-      "description": "<p><strong>Fixed Income Division - Municipal Securities - Municipal Capital Markets / Municipal Lending - Associate (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-29T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.96,
-      "score": 91,
-      "companyDetails": {
-        "website": null,
-        "description": "Fixed Income Division - Municipal Securities - Municipal Capital Markets / Municipal Lending - Associate (New York) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -40728,6 +40498,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-44bf4859",
+      "title": "MSIM - Capital Partners - Pre-MBA Acquisitions Associate (2027)",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/MSIM---Capital-Partners---Pre-MBA-Acquisitions-Associate--2027-_JR046355-1",
+      "description": "",
+      "postingDate": "2026-12-17T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 90,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-b6e01af6",
       "title": "Biotech Associate",
       "company": "T. Rowe Price",
@@ -40968,34 +40764,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-892a044c",
-      "title": "Associate, Banking",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800507419",
-      "description": "<p><strong>Associate, Banking</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-10T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday",
-        "2 openings"
-      ],
-      "confidence": 0.75,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate, Banking at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-71e4d834",
       "title": "Associate, Direct",
       "company": "HarbourVest",
@@ -41101,33 +40869,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-1628e36e",
-      "title": "Equity Research - Associate, Metals & Mining (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801786100",
-      "description": "<p><strong>Equity Research - Associate, Metals & Mining (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-09T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.95,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Equity Research - Associate, Metals & Mining (New York) at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-7a444ee0",
       "title": "ETF Sales Trader - 2027 Graduate Program (August Start)",
       "company": "Old Mission",
@@ -41182,33 +40923,6 @@
         "logo": null
       },
       "programType": "insight"
-    },
-    {
-      "jobId": "wsmm-workday-cea9c353",
-      "title": "Equity Research – Associate, Fintech & Payments (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549797759606",
-      "description": "<p><strong>Equity Research – Associate, Fintech & Payments (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-08T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.95,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Equity Research – Associate, Fintech & Payments (New York) at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
     },
     {
       "jobId": "wsmm-public_trackers-948e6e2b",
@@ -41591,35 +41305,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-8e9d9498",
-      "title": "MSIM Growth & Innovation - Associate/Analyst",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801294756",
-      "description": "<p><strong>MSIM Growth & Innovation - Associate/Analyst</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-12T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Acquisition",
-        "Full-Time",
-        "source:workday",
-        "Asset management",
-        "source:public_trackers"
-      ],
-      "confidence": 0.9,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "MSIM Growth & Innovation - Associate/Analyst at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -42563,87 +42248,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-ef6f4c85",
-      "title": "Global Capital Markets - Infrastructure Capital Markets Associate - New York",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549799038683",
-      "description": "<p><strong>Global Capital Markets - Infrastructure Capital Markets Associate - New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-07-21T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Global Capital Markets - Infrastructure Capital Markets Associate - New York at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-15ed6583",
-      "title": "Investment Banking Division - Industrials - Associate",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549796915155",
-      "description": "<p><strong>Investment Banking Division - Industrials - Associate</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-07-10T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Division - Industrials - Associate at Morgan Stanley. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-b871a07e",
-      "title": "Investment Banking Division - FIG Benelux - Associate  -",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549798858780",
-      "description": "<p><strong>Investment Banking Division - FIG Benelux - Associate  -</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-07-09T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Division - FIG Benelux - Associate  - at Morgan Stanley. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-oraclecloud-06994b70",
       "title": "Global Investment Banking - Private Capital Markets, Associate",
       "company": "J.P. Morgan",
@@ -42667,33 +42271,6 @@
       "companyDetails": {
         "website": null,
         "description": "Global Investment Banking - Private Capital Markets, Associate at J.P. Morgan. Location: Central and Western, Hong Kong Island, Hong Kong.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-72eb037c",
-      "title": "Investment Banking Division - FIG Italy (London) - Associate",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549798366398",
-      "description": "<p><strong>Investment Banking Division - FIG Italy (London) - Associate</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-06-23T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Investment Banking",
-      "jobTags": [
-        "IB",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 90,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Division - FIG Italy (London) - Associate at Morgan Stanley. Location: London, United Kingdom.",
         "logo": null
       }
     },
@@ -44326,33 +43903,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-19886fa8",
-      "title": "Fixed Income Division - Associate, Structured Rates Options Strategist (London)",
-      "company": "Morgan Stanley",
-      "location": "London, United Kingdom",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549802099926",
-      "description": "<p><strong>Fixed Income Division - Associate, Structured Rates Options Strategist (London)</strong> at Morgan Stanley. Location: London, United Kingdom.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-22T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.93,
-      "score": 89,
-      "companyDetails": {
-        "website": null,
-        "description": "Fixed Income Division - Associate, Structured Rates Options Strategist (London) at Morgan Stanley. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-bf9b9829",
       "title": "Electronic Trading Quantitative Analyst",
       "company": "UBS",
@@ -44739,36 +44289,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-976365e3",
-      "title": "Overnight Non-Dollar Fixed Income Sales & Trading Analyst/Associate",
-      "company": "Morgan Stanley",
-      "location": "Sandy, UT; Alpharetta, GA; Chicago, IL; +2 more",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801550887",
-      "description": "<p><strong>Overnight Non-Dollar Fixed Income Sales & Trading Analyst/Associate</strong> at Morgan Stanley. Location: Sandy, UT; Alpharetta, GA; Chicago, IL; Dallas, TX.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-25T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Trading",
-        "Full-Time",
-        "source:workday",
-        "Sales & trading",
-        "source:public_trackers",
-        "2 openings"
-      ],
-      "confidence": 0.99,
-      "score": 89,
-      "companyDetails": {
-        "website": null,
-        "description": "Overnight Non-Dollar Fixed Income Sales & Trading Analyst/Associate at Morgan Stanley. Location: Sandy, UT; Alpharetta, GA; Chicago, IL; Dallas, TX.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-efinancialcareers-46508cd2",
       "title": "Equity Research Associate - Biotechnology",
       "company": "Jefferies",
@@ -45034,33 +44554,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-b70a20ed",
-      "title": "Equity Research – Analyst/Associate, Utilities & Clean Tech Associate (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801216267",
-      "description": "<p><strong>Equity Research – Analyst/Associate, Utilities & Clean Tech Associate (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-06T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.99,
-      "score": 89,
-      "companyDetails": {
-        "website": null,
-        "description": "Equity Research – Analyst/Associate, Utilities & Clean Tech Associate (New York) at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-greenhouse-c007da46",
       "title": "Senior Analyst - Associate, Financial Advisory (New York and San Francisco)",
       "company": "ICONIQ Capital",
@@ -45249,33 +44742,6 @@
       "companyDetails": {
         "website": null,
         "description": "Aspect Capital is a London-based quantitative investment manager that uses systematic models to trade global financial markets. Founded in 1997, the firm applies statistical and machine learning techniques to a wide range of liquid instruments including futures, currencies, and equities. Aspect is known for its managed futures strategies and its emphasis on research, transparency, and technology. ",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-5895edea",
-      "title": "Equity Research – Analyst/Associate, Airlines & Freight Transportation (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800769665",
-      "description": "<p><strong>Equity Research – Analyst/Associate, Airlines & Freight Transportation (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-14T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 89,
-      "companyDetails": {
-        "website": null,
-        "description": "Equity Research – Analyst/Associate, Airlines & Freight Transportation (New York) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -48212,33 +47678,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-4d5abbeb",
-      "title": "Institutional Equity - Prime Brokerage Strat, Associate (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801918252",
-      "description": "<p><strong>Institutional Equity - Prime Brokerage Strat, Associate (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-16T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.86,
-      "score": 88,
-      "companyDetails": {
-        "website": null,
-        "description": "Institutional Equity - Prime Brokerage Strat, Associate (New York) at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-0fbd7dc3",
       "title": "Associate, Strategic Financing, PFS - New York",
       "company": "BlackRock",
@@ -50446,6 +49885,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-deaabb55",
+      "title": "Fixed Income Division - Associate, Structured Rates Options Strategist (London)",
+      "company": "Morgan Stanley",
+      "location": "London, United Kingdom",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/London-United-Kingdom/Fixed-Income-Division---Associate--Structured-Rates-Options-Strategist--London-_JR048227",
+      "description": "",
+      "postingDate": "2026-12-23T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.85,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-f50bcce5",
       "title": "Associate, Life Sciences",
       "company": "General Atlantic",
@@ -51715,33 +51179,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-33378737",
-      "title": "Equity Research – Associate, SMID Cap Biotech (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800829720",
-      "description": "<p><strong>Equity Research – Associate, SMID Cap Biotech (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-18T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 87,
-      "companyDetails": {
-        "website": null,
-        "description": "Equity Research – Associate, SMID Cap Biotech (New York) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -53273,6 +52710,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-d61a2537",
+      "title": "MSIM Tactical Value, Acquisitions Associate (2027 Program)",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/MSIM-Tactical-Value--Acquisitions-Associate--2027-Program-_JR043156",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Private Equity",
+      "jobTags": [
+        "PE",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 0.97,
+      "score": 87,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-1964f1dc",
       "title": "Crypto Trader",
       "company": "Drw",
@@ -54198,33 +53661,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-30a03f12",
-      "title": "Fixed Income Division - Associate, ETF Desk Quantitative Strategist  (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801532718",
-      "description": "<p><strong>Fixed Income Division - Associate, ETF Desk Quantitative Strategist  (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-02T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.94,
-      "score": 86,
-      "companyDetails": {
-        "website": null,
-        "description": "Fixed Income Division - Associate, ETF Desk Quantitative Strategist  (New York) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -55532,34 +54968,6 @@
       "companyDetails": {
         "website": null,
         "description": "Menzies is a UK-based accounting and advisory firm providing audit, tax, business recovery, and outsourced services to SMEs, entrepreneurs, and family-owned businesses. With offices across southern England, the firm serves clients across a wide range of sectors including manufacturing, property, logistics, and healthcare. Menzies adopts a partner-led, consultative approach and is known for its “Br",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-92218a77",
-      "title": "MSIM Tactical Value, Acquisitions Associate (2027 Program)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800148436",
-      "description": "<p><strong>MSIM Tactical Value, Acquisitions Associate (2027 Program)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-09-09T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Private Equity",
-      "jobTags": [
-        "PE",
-        "Acquisition",
-        "Full-Time",
-        "Cycle:2027",
-        "source:workday"
-      ],
-      "confidence": 0.94,
-      "score": 86,
-      "companyDetails": {
-        "website": null,
-        "description": "MSIM Tactical Value, Acquisitions Associate (2027 Program) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -57249,35 +56657,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-67df0d66",
-      "title": "Fixed Income Division - Analyst or Associate, Municipal Markets (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800342032",
-      "description": "<p><strong>Fixed Income Division - Analyst or Associate, Municipal Markets (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-17T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Strats",
-        "Full-Time",
-        "source:workday",
-        "Sales & trading",
-        "source:public_trackers"
-      ],
-      "confidence": 0.85,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": "Fixed Income Division - Analyst or Associate, Municipal Markets (New York) at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-public_trackers-91f6dd1c",
       "title": "Summer Analyst",
       "company": "Barry-Wehmiller",
@@ -57381,33 +56760,6 @@
       "companyDetails": {
         "website": null,
         "description": "Please only apply to the one job you feel best fits your skillset and experience. If our team feels you are better suited for another role, we will reach out about the alternate opportunity.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-95115435",
-      "title": "Investment Banking Real Estate Analyst - New York",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801017404",
-      "description": "<p><strong>Investment Banking Real Estate Analyst - New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-28T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Real Estate Analyst - New York at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -58054,33 +57406,6 @@
       "companyDetails": {
         "website": null,
         "description": "Asset Management. Class of 2028. All Candidates. 2027 Asset Management Fixed Income Division Summer Analyst",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-b25b7f26",
-      "title": "Equity Research – Associate, Softlines/Apparel/Footwear (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549799680895",
-      "description": "<p><strong>Equity Research – Associate, Softlines/Apparel/Footwear (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-08-21T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Equity Research",
-      "jobTags": [
-        "ER",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 85,
-      "companyDetails": {
-        "website": null,
-        "description": "Equity Research – Associate, Softlines/Apparel/Footwear (New York) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -60913,6 +60238,31 @@
       "companyDetails": {
         "website": null,
         "description": "Full details are on the firm's posting — apply via the link above.",
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-e86228fd",
+      "title": "Private Markets Hedging Senior Analyst / Associate",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Private-Markets-Hedging-Senior-Analyst---Associate_PT-JR047606",
+      "description": "",
+      "postingDate": "2026-12-11T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Sales & Trading",
+      "jobTags": [
+        "S&T",
+        "source:workday"
+      ],
+      "confidence": 0.65,
+      "score": 84,
+      "companyDetails": {
+        "website": null,
+        "description": null,
         "logo": null
       }
     },
@@ -64616,33 +63966,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-43926674",
-      "title": "Investment Banking Real Estate Associate - New York",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801174060",
-      "description": "<p><strong>Investment Banking Real Estate Associate - New York</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-04T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Banking",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 83,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Banking Real Estate Associate - New York at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-3f89d85b",
       "title": "EMEA Corporate Access Associate (f/m/x)",
       "company": "Deutsche Bank",
@@ -66510,33 +65833,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-fa359984",
-      "title": "Associate, Strats",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800478984",
-      "description": "<p><strong>Associate, Strats</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-07T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.75,
-      "score": 82,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate, Strats at Morgan Stanley. Location: New York, NY.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-workday-1d2da843",
       "title": "Non-Linear Rates & Structured Notes Strat",
       "company": "Deutsche Bank",
@@ -66559,33 +65855,6 @@
       "companyDetails": {
         "website": null,
         "description": "Non-Linear Rates & Structured Notes Strat at Deutsche Bank. Location: London, United Kingdom.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-0cfa28ac",
-      "title": "Quants/Strats (Institutional Securities) : Job Level - Associate",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801705774",
-      "description": "<p><strong>Quants/Strats (Institutional Securities) : Job Level - Associate</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-12-04T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Quantitative Strategists",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.78,
-      "score": 82,
-      "companyDetails": {
-        "website": null,
-        "description": "Quants/Strats (Institutional Securities) : Job Level - Associate at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -69852,34 +69121,6 @@
       "programType": "insight"
     },
     {
-      "jobId": "wsmm-workday-bb403f1a",
-      "title": "Real Estate Investing, Pre-MBA Associate (2027 Program)",
-      "company": "Morgan Stanley",
-      "location": "Los Angeles, CA",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549795569965",
-      "description": "<p><strong>Real Estate Investing, Pre-MBA Associate (2027 Program)</strong> at Morgan Stanley. Location: Los Angeles, CA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-09-22T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Real Estate",
-      "jobTags": [
-        "RE",
-        "Pre-MBA 1",
-        "Full-Time",
-        "Cycle:2027",
-        "source:workday"
-      ],
-      "confidence": 1.0,
-      "score": 81,
-      "companyDetails": {
-        "website": null,
-        "description": "Real Estate Investing, Pre-MBA Associate (2027 Program) at Morgan Stanley. Location: Los Angeles, CA.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-ashby-5d8ae3c5",
       "title": "Associate Member of Trading Staff",
       "company": "Voleon Group",
@@ -71365,6 +70606,32 @@
       }
     },
     {
+      "jobId": "wsmm-workday-d6197595",
+      "title": "Real Estate Investing, Pre-MBA Associate (2027 Program)",
+      "company": "Morgan Stanley",
+      "location": "Los Angeles, CA",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Los-Angeles-California-United-States-of-America/Real-Estate-Investing--Pre-MBA-Associate--2027-Program-_JR028854",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Real Estate",
+      "jobTags": [
+        "RE",
+        "Cycle:2027",
+        "source:workday"
+      ],
+      "confidence": 1.0,
+      "score": 81,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-workday-bb67994c",
       "title": "Stagiaire Analyste en Transactions, Hotels & Hospitality H/F",
       "company": "JLL",
@@ -72601,33 +71868,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-13dfdf33",
-      "title": "Institutional Equity Division - Asia Quantitative & Derivative Strategies, Associate (Hong Kong)",
-      "company": "Morgan Stanley",
-      "location": "Hong Kong, Hong Kong",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800448824",
-      "description": "<p><strong>Institutional Equity Division - Asia Quantitative & Derivative Strategies, Associate (Hong Kong)</strong> at Morgan Stanley. Location: Hong Kong, Hong Kong.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-09-29T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Admin/Support",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.78,
-      "score": 80,
-      "companyDetails": {
-        "website": null,
-        "description": "Institutional Equity Division - Asia Quantitative & Derivative Strategies, Associate (Hong Kong) at Morgan Stanley. Location: Hong Kong, Hong Kong.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-lever-46d003d3",
       "title": "Associate, Investments (Infrastructure Focus)",
       "company": "CIM Group",
@@ -72732,33 +71972,6 @@
       "companyDetails": {
         "website": null,
         "description": "About Five Rings Five Rings is a proprietary trading firm founded with a vision of combining strategy, innovation and technology to succeed in today’s global markets. With offices in New York, Boca Raton, London and Amsterdam, Five Rings trades in various domestic and international markets, both established and esoteric. Our team constantly seeks new opportunities, analyzes their risks and rewards",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-e684a1fd",
-      "title": "Fixed Income Division – Associate, Applied Mathematician - Electronic Trading & Quantitative Finance (New York)",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549798072296",
-      "description": "<p><strong>Fixed Income Division – Associate, Applied Mathematician - Electronic Trading & Quantitative Finance (New York)</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-08-21T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.91,
-      "score": 80,
-      "companyDetails": {
-        "website": null,
-        "description": "Fixed Income Division – Associate, Applied Mathematician - Electronic Trading & Quantitative Finance (New York) at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -74919,33 +74132,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-1f20fa3d",
-      "title": "Associate Investment Engineer - Parametric",
-      "company": "Morgan Stanley",
-      "location": "Minneapolis, MN; Boston, MA; Seattle, WA",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549799038203",
-      "description": "<p><strong>Associate Investment Engineer - Parametric</strong> at Morgan Stanley. Location: Minneapolis, MN; Boston, MA; Seattle, WA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.84,
-      "score": 79,
-      "companyDetails": {
-        "website": null,
-        "description": "Associate Investment Engineer - Parametric at Morgan Stanley. Location: Minneapolis, MN; Boston, MA; Seattle, WA.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-phenom-46049da6",
       "title": "Senior Business Analyst, AVP II - State Street Investment Management",
       "company": "State Street",
@@ -75134,33 +74320,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-a404eb13",
-      "title": "Real Assets Sustainability US - Investment Management - Associate / Senior Associate",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549797759124",
-      "description": "<p><strong>Real Assets Sustainability US - Investment Management - Associate / Senior Associate</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-08-10T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Portfolio Management",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.91,
-      "score": 79,
-      "companyDetails": {
-        "website": null,
-        "description": "Real Assets Sustainability US - Investment Management - Associate / Senior Associate at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -76736,33 +75895,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-c19e8781",
-      "title": "Institutional Equity Division - Associate, Client Coverage Representative, Prime Brokerage (Sydney)",
-      "company": "Morgan Stanley",
-      "location": "Sydney, New South Wales, Australia",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549800443675",
-      "description": "<p><strong>Institutional Equity Division - Associate, Client Coverage Representative, Prime Brokerage (Sydney)</strong> at Morgan Stanley. Location: Sydney, New South Wales, Australia.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-09-24T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Sales & Trading",
-      "jobTags": [
-        "S&T",
-        "Client Services",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.72,
-      "score": 78,
-      "companyDetails": {
-        "website": null,
-        "description": "Institutional Equity Division - Associate, Client Coverage Representative, Prime Brokerage (Sydney) at Morgan Stanley. Location: Sydney, New South Wales, Australia.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-trackr-44b6963c",
       "title": "Financial Analyst Intern 2027",
       "company": "Amazon",
@@ -78109,6 +77241,31 @@
       }
     },
     {
+      "jobId": "wsmm-workday-d6c5bdf0",
+      "title": "Institutional Equity - Prime Brokerage Strat, Associate (New York)",
+      "company": "Morgan Stanley",
+      "location": "New York, NY",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Institutional-Equity---Prime-Brokerage-Strat--Associate--New-York-_JR047766",
+      "description": "",
+      "postingDate": "2026-12-17T00:00:00Z",
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Quantitative Research",
+      "jobTags": [
+        "QR",
+        "source:workday"
+      ],
+      "confidence": 0.55,
+      "score": 77,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
       "jobId": "wsmm-greenhouse-0264ecdd",
       "title": "M&A/Integration Accounting Lead",
       "company": "Stripe",
@@ -78192,60 +77349,6 @@
       "companyDetails": {
         "website": null,
         "description": "Summer 2028 Financial Analyst (Class of 2029), Transaction Opinions - Multiple Locations at Houlihan Lokey. Location: 5 Locations.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-b8e0705f",
-      "title": "Investment Strategist - Parametric",
-      "company": "Morgan Stanley",
-      "location": "Minneapolis, MN; Seattle, WA",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549797996925",
-      "description": "<p><strong>Investment Strategist - Parametric</strong> at Morgan Stanley. Location: Minneapolis, MN; Seattle, WA.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Portfolio Management",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.91,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Investment Strategist - Parametric at Morgan Stanley. Location: Minneapolis, MN; Seattle, WA.",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-346caa64",
-      "title": "Quantitative Risk & Portfolio Analytics - Associate",
-      "company": "Morgan Stanley",
-      "location": "New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549799496830",
-      "description": "<p><strong>Quantitative Risk & Portfolio Analytics - Associate</strong> at Morgan Stanley. Location: New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-10-15T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Research",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.76,
-      "score": 77,
-      "companyDetails": {
-        "website": null,
-        "description": "Quantitative Risk & Portfolio Analytics - Associate at Morgan Stanley. Location: New York, NY.",
         "logo": null
       }
     },
@@ -80006,33 +79109,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-1b941e08",
-      "title": "Client Financing Strategist (Front Desk Quant) (Hybrid) / Stratège quantitatif en financement de la clientèle (hybride)",
-      "company": "Morgan Stanley",
-      "location": "Montreal, Quebec, Canada",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801184481",
-      "description": "<p><strong>Client Financing Strategist (Front Desk Quant) (Hybrid) / Stratège quantitatif en financement de la clientèle (hybride)</strong> at Morgan Stanley. Location: Montreal, Quebec, Canada.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-09T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 76,
-      "companyDetails": {
-        "website": null,
-        "description": "Client Financing Strategist (Front Desk Quant) (Hybrid) / Stratège quantitatif en financement de la clientèle (hybride) at Morgan Stanley. Location: Montreal, Quebec, Canada.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-ukg-7d607567",
       "title": "ACQUISITIONS & DEVELOPMENT MANAGER, MULTIFAMILY DEVELOPMENT",
       "company": "Kennedy Wilson",
@@ -80248,33 +79324,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-7ca0647f",
-      "title": "Quantitative Strategies",
-      "company": "Morgan Stanley",
-      "location": "Budapest, Budapest, Hungary; Hungary",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549782970937",
-      "description": "<p><strong>Quantitative Strategies</strong> at Morgan Stanley. Location: Budapest, Budapest, Hungary; Hungary.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-09-07T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.9,
-      "score": 76,
-      "companyDetails": {
-        "website": null,
-        "description": "Quantitative Strategies at Morgan Stanley. Location: Budapest, Budapest, Hungary; Hungary.",
         "logo": null
       }
     },
@@ -81352,33 +80401,6 @@
       }
     },
     {
-      "jobId": "wsmm-workday-5c0d2822",
-      "title": "Commodities Strategist",
-      "company": "Morgan Stanley",
-      "location": "Budapest, Budapest, Hungary",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549799511771",
-      "description": "<p><strong>Commodities Strategist</strong> at Morgan Stanley. Location: Budapest, Budapest, Hungary.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-08-06T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Quant Strategist",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 74,
-      "companyDetails": {
-        "website": null,
-        "description": "Commodities Strategist at Morgan Stanley. Location: Budapest, Budapest, Hungary.",
-        "logo": null
-      }
-    },
-    {
       "jobId": "wsmm-trackr-9cb90c64",
       "title": "Associate, Client Service, 2027",
       "company": "AlphaSights",
@@ -81403,33 +80425,6 @@
       "companyDetails": {
         "website": null,
         "description": "AlphaSights is a global professional services firm that connects business leaders and investment professionals with industry experts to support decision-making through primary research. Headquartered in London, with offices in New York, Dubai, Hong Kong, and other major cities, the firm facilitates one-on-one consultations, expert interviews, and custom knowledge sourcing across virtually every in",
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-b1e0deb0",
-      "title": "FXEM Business Analytics Strategist",
-      "company": "Morgan Stanley",
-      "location": "Budapest, Budapest, Hungary",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549794922444",
-      "description": "<p><strong>FXEM Business Analytics Strategist</strong> at Morgan Stanley. Location: Budapest, Budapest, Hungary.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-03-04T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Quantitative Research",
-      "jobTags": [
-        "QR",
-        "Strats",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.85,
-      "score": 74,
-      "companyDetails": {
-        "website": null,
-        "description": "FXEM Business Analytics Strategist at Morgan Stanley. Location: Budapest, Budapest, Hungary.",
         "logo": null
       }
     },
@@ -81856,6 +80851,31 @@
         "source:searchfunder"
       ],
       "confidence": 1.0,
+      "score": 74,
+      "companyDetails": {
+        "website": null,
+        "description": null,
+        "logo": null
+      }
+    },
+    {
+      "jobId": "wsmm-workday-b995508f",
+      "title": "Portfolio Management Associate",
+      "company": "Morgan Stanley",
+      "location": "Boston, MA",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/Boston-Massachusetts-United-States-of-America/Portfolio-Management-Associate_JR037563",
+      "description": "",
+      "postingDate": null,
+      "deadline": null,
+      "salary": null,
+      "jobType": "fullTime",
+      "isRemote": false,
+      "category": "Asset Management",
+      "jobTags": [
+        "AM",
+        "source:workday"
+      ],
+      "confidence": 0.7,
       "score": 74,
       "companyDetails": {
         "website": null,
@@ -83018,33 +82038,6 @@
       "companyDetails": {
         "website": null,
         "description": null,
-        "logo": null
-      }
-    },
-    {
-      "jobId": "wsmm-workday-a1cd1689",
-      "title": "Concentrated Equity Specialist, ED",
-      "company": "Morgan Stanley",
-      "location": "Purchase, NY; New York, NY",
-      "url": "https://morganstanley.eightfold.ai/careers/job/549801274068",
-      "description": "<p><strong>Concentrated Equity Specialist, ED</strong> at Morgan Stanley. Location: Purchase, NY; New York, NY.</p><p>Full details are on the firm's posting — apply via the link above.</p>",
-      "postingDate": "2026-11-11T00:00:00Z",
-      "deadline": null,
-      "salary": null,
-      "jobType": "fullTime",
-      "isRemote": false,
-      "category": "Asset Management",
-      "jobTags": [
-        "AM",
-        "Other",
-        "Full-Time",
-        "source:workday"
-      ],
-      "confidence": 0.68,
-      "score": 71,
-      "companyDetails": {
-        "website": null,
-        "description": "Concentrated Equity Specialist, ED at Morgan Stanley. Location: Purchase, NY; New York, NY.",
         "logo": null
       }
     },
